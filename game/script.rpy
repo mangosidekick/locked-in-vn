@@ -20,11 +20,11 @@ label start:
     # replace it by adding a file named "eileen happy.png" to the images
     # directory.
 
-    show claro
+    show claro hnormal esmile bmad msmile_open home
 
     # These display lines of dialogue.
 
-    c "You've created a new Ren'Py game."
+    c "WHATS UP MADLANG PIPOL."
 
     c "Once you add a story, pictures, and music, you can release it to the world!"
 

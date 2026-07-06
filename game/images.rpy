@@ -7,13 +7,45 @@ layeredimage claro:
 
     #outfit
     group outfit:
-        attribute normal default
+        attribute onormal default
         attribute home 
         attribute fancy 
     
+    #fx
+    group fx:
+        attribute blush
+        attribute sweat
     #face
+    group brow:
+        attribute bnormal default
+        attribute bhappy
+        attribute bsad
+        attribute bmad
+        attribute bhuh
+
+    group eyes:
+        attribute enormal default
+        attribute esmile
+        attribute eshock
+        attribute eaway
+        attribute elid
+        attribute esquint
+        attribute eclosed_1
+        attribute eclosed_2
+        attribute ewink
+
+    group mouth:
+        attribute mnormal default
+        attribute msmile_small
+        attribute msmile_big
+        attribute msmile_open
+        attribute mopen
+        attribute mopen_wide
+        attribute mscowl
+        attribute mfrown
+        attribute mtongue
 
     #hair
     group hair:
-        attribute normal default
+        attribute hnormal default
         attribute wet
