@@ -20,7 +20,7 @@ label start:
     # replace it by adding a file named "eileen happy.png" to the images
     # directory.
 
-    show claro hnormal esmile bmad msmile_open home
+    show claro mtongue hnormal onormal esmile bhappy
 
     # These display lines of dialogue.
 

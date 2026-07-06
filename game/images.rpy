@@ -9,7 +9,8 @@ layeredimage claro:
     group outfit:
         attribute onormal default
         attribute home 
-        attribute fancy 
+        attribute fancy_dry
+        attribute fancy_wet
     
     #fx
     group fx:
