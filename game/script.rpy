@@ -3,33 +3,101 @@
 # Declare characters used by this game. The color argument colorizes the
 # name of the character.
 
-define c = Character("Claro")
-
-
-# The game starts here.
+define c = Character("Claro", who_color="#738125", what_color="#6F1C21")
+define p = Character("[playername]")
 
 label start:
 
-    # Show a background. This uses a placeholder by default, but you can
-    # add a file (named either "bg room.png" or "bg room.jpg") to the
-    # images directory to show it.
-
     scene bg room
 
-    # This shows a character sprite. A placeholder is used, but you can
-    # replace it by adding a file named "eileen happy.png" to the images
-    # directory.
+    "Ah... college. You've been studying in this institution as an art student for a year now."
+    "Here, you have introduced yourself countless times throughout your varied classes."
 
-    show claro mtongue hnormal onormal esmile bhappy
+    $ playername = renpy.input("My name is...", default = "Juno", length = 32)
+    $ playername = playername.strip()
+    $ playername = playername.capitalize()
 
-    # These display lines of dialogue.
+    $ surname = renpy.input("My surname is...", default = "Flores", length = 32)
+    $ surname = surname.strip()
+    $ surname = surname.capitalize()
 
-    c "WHATS UP MADLANG PIPOL."
+    p "{i}I go by...{/i}"
 
-    c "Once you add a story, pictures, and music, you can release it to the world!"
+    menu:
+        "she/her":
+            $prosub = "she"
+            $procon = "she's"
+            $proobj = "her"
+        "he/him":
+            $prosub = "he"
+            $procon = "he's"
+            $proobj = "his"
+        "they/them":
+            $prosub = "they"
+            $procon = "they're"
+            $proobj = "their"
 
-    "Narrators don't actually need to be defined."
+    "You and your fellow students have been prepared by your professors for this dreaded week many times before."
+    menu:
+        "I've been pretty productive when it came to my studies, I just need one more week to review everything.":
+            p "{i}The last thing I want is to fail this year.{/i}"
+
+        "I've just been chilling for the majority of this term.":
+
+            p "{i}Having average scores is fine, no need to sweat about stuff like this.{/i}"
+
+        "I've barely done any studying at all.":
+            p "{i}I submit my work on time- most of the time? Well, I've gotten this far...{/i}"
+
+    "{size=-10}{color=#6F1C21}Psst.{/color}"
+
+    "Nevertheless, you'd be happy to finally take a break after this exhausting term. And if you succeed, you're finally a third year!"
+
+    "{color=#6F1C21}{i}Hoy!{/i}{/color}"
+
+    "Looks like someone's trying to get your attention."
+
+    # DRAW CG HERE!!!
+
+    show claro hnormal onormal enormal bhuh mopen
+
+    c "Earth to Captain [surname], I repeat, Earth to Captain [surname]?"
+
+    show claro hnormal onormal esmile mopen_wide bmad
+
+    c "[playername]. You've been staring into space for like, 5 minutes now."
+
+    show claro mfrown
+
+    p "Ah-"
+
+    show claro hnormal onormal enormal bnormal mnormal
+
+    "Your friend Claro's been trying to get your attention this entire time."
+
+    show claro hnormal enormal mnormal bnormal
+
+    "You can't help but reminisce about when you first met him..."
+
+    show claro hnormal onormal elid bnormal mnormal
+    
+    "You happened to be classmates in several subjects during your first year. The two of you instantly clicked, and you've been close friends ever since..."
+    
+    show claro hnormal onormal bmad mfrown esquint
+    
+    "But even though it's been a year already, it feels like you don't know Claro as much as you'd have hoped..."
+
+    show claro hnormal onormal esmile mopen_wide bmad
+
+    c "Yeah, okay, nice talk."
+
+    p "W-WAIT! Wait- sorry. Do you need anything?"
+
+    c "Before that, you okay?"
+
+    "Your professor arrives, marking the end of your conversation. The next week is the perfect opportunity to get to know Claro a little more..."
+
+
 
     # This ends the game.
-
     return
