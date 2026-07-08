@@ -13,6 +13,6 @@ menu:
     "no study point":
         c "ok"
 
-    menu:
-        "ending time":
-            jump endings
+menu:
+    "ending time":
+        jump endings

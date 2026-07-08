@@ -12,7 +12,7 @@ menu:
 
     "no study point":
         c "ok"
-        
-    menu:
-        "Go to next day":
-            jump wednesday
+
+menu:
+    "Go to next day":
+        jump wednesday
