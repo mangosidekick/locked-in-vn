@@ -6,6 +6,9 @@
 define c = Character("Claro", who_color="#738125", what_color="#6F1C21")
 define p = Character("[playername]")
 
+default points_favor = 0
+default points_study = 0
+
 label start:
 
     scene bg room
@@ -59,19 +62,19 @@ label start:
 
     # DRAW CG HERE!!!
 
-    show claro hnormal onormal enormal bhuh mopen
+    scene claro_classroom with dissolve
 
     c "Earth to Captain [surname], I repeat, Earth to Captain [surname]?"
 
-    show claro hnormal onormal esmile mopen_wide bmad
-
     c "[playername]. You've been staring into space for like, 5 minutes now."
 
-    show claro mfrown
+    scene bg room with dissolve
+
+    show claro bhuh esmile mopen
 
     p "Ah-"
 
-    show claro hnormal onormal enormal bnormal mnormal
+    show claro hnormal onormal enormal mnormal bhuh
 
     "Your friend Claro's been trying to get your attention this entire time."
 
@@ -96,6 +99,13 @@ label start:
     c "Before that, you okay?"
 
     "Your professor arrives, marking the end of your conversation. The next week is the perfect opportunity to get to know Claro a little more..."
+
+    label calendar_select:
+    menu:
+        "Monday":
+            jump monday
+            
+
 
 
 
