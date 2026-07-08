@@ -6,6 +6,13 @@ label monday:
 
     c "This is monday"
 
-    menu:
-        "Go to next day":
-            jump tuesday
+menu:
+    "+ study point":
+        $ points_study += 1
+
+    "no study point":
+        c "ok"
+    
+menu:
+    "Go to next day":
+        jump tuesday

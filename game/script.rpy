@@ -42,7 +42,7 @@ label start:
 
     "You and your fellow students have been prepared by your professors for this dreaded week many times before."
     menu:
-        "I've been pretty productive when it came to my studies, I just need one more week to review everything.":
+        "I've been pretty productive when it came to my studies.":
             p "{i}The last thing I want is to fail this year.{/i}"
 
         "I've just been chilling for the majority of this term.":
@@ -70,7 +70,7 @@ label start:
 
     scene bg room with dissolve
 
-    show claro bhuh esmile mopen
+    show claro bhuh esmile mnormal with dissolve
 
     p "Ah-"
 

@@ -6,6 +6,13 @@ label sunday:
 
     c "This is sunday"
 
+menu:
+    "+ study point":
+        $ points_study += 1
+
+    "no study point":
+        c "ok"
+
     menu:
         "ending time":
             jump endings
