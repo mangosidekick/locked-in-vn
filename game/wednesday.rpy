@@ -14,5 +14,12 @@ menu:
         c "ok"
 
 menu:
+    "+ favor point":
+        $ points_favor += 1
+
+    "no favor point":
+        c "ok"
+        
+menu:
     "Go to next day":
         jump thursday
