@@ -7,11 +7,11 @@ label endings:
     c "This is the end of the game"
 
     label ending_evaluation:
-        if points_study >= 21:
+        if points_study >= 18:
             jump exam_best
-        elif points_study >= 14 and < 21:
+        elif points_study >= 13 and points_study <= 17:
             jump exam_good
-        elif points_study >= 7 and < 14:
+        elif points_study >= 6 and points_study <= 12:
             jump exam_pass
         else:
             jump exam_fail
@@ -25,7 +25,7 @@ label endings:
     label exam_good:
         scene bg room
         show claro
-        c "u did good"
+        c "u did great"
         jump date_ask
 
     label exam_pass:
