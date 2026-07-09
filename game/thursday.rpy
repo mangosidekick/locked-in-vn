@@ -6,20 +6,69 @@ label thursday:
 
     c "This is thursday"
 
-menu:
-    "+ study point":
-        $ points_study += 1
+    menu:
+        "study":
+            "study yes"
+            jump study_thursday
+        "no study":
+            jump after_thursday
 
-    "no study point":
-        c "ok"
+    label study_thursday:
 
-menu:
-    "+ favor point":
-        $ points_favor += 1
+        menu:
+            "+ study point":
+                $ points_study += 1
 
-    "no favor point":
-        c "ok"
-        
-menu:
-    "Go to next day":
-        jump friday
+            "no study point":
+                c "ok"
+
+        menu:
+            "+ study point":
+                $ points_study += 1
+
+            "no study point":
+                c "ok"
+
+        menu:
+            "+ study point":
+                $ points_study += 1
+
+            "no study point":
+                c "ok"
+
+        c "favor stuff"
+
+        menu:
+            "+ favor point":
+                $ points_favor += 1
+
+            "no favor point":
+                c "lol"
+
+            "no favor point":
+                c "ok"
+
+        menu:
+            "+ favor point":
+                $ points_favor += 1
+
+            "no favor point":
+                c "lol"
+
+            "no favor point":
+                c "ok"
+
+        menu:
+            "+ favor point":
+                $ points_favor += 1
+
+            "no favor point":
+                c "lol"
+
+            "no favor point":
+                c "ok"
+
+    label after_thursday:
+        menu:
+            "Go to next day":
+                jump friday

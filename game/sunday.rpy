@@ -6,20 +6,21 @@ label sunday:
 
     c "This is sunday"
 
-menu:
-    "+ study point":
-        $ points_study += 1
+    label urgent_study:
+        if points_study < 7:
+        menu:
+            "YOU GOTTA STUDY BRO HOLY SHIT":
+                $ points_study += 1
+                jump endings
+        else:
+        menu:
+            "study one more time":
+                $ points_study += 1
+                jump endings
 
-    "no study point":
-        c "ok"
+            "hang out with claro one more time":
+                $ points_favor += 1
+                jump endings
 
-menu:
-    "+ favor point":
-        $ points_favor += 1
-
-    "no favor point":
-        c "ok"
-        
-menu:
-    "ending time":
-        jump endings
+            "relax today":
+                jump endings

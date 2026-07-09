@@ -7,22 +7,38 @@ label endings:
     c "This is the end of the game"
 
     label ending_evaluation:
-        if points_study >= 4:
+        if points_study >= 21:
+            jump exam_best
+        elif points_study >= 14 and < 21:
+            jump exam_good
+        elif points_study >= 7 and < 14:
             jump exam_pass
         else:
             jump exam_fail
+
+    label exam_best:
+        scene bg room
+        show claro
+        c "full score wow"
+        jump date_ask
+
+    label exam_good:
+        scene bg room
+        show claro
+        c "u did good"
+        jump date_ask
+
+    label exam_pass:
+        scene bg room
+        show claro
+        c "u barely passed the exam"
+        jump date_ask
 
     label exam_fail:
         scene bg room
         show claro
         c "u failed the exam"
         jump end_credits
-
-    label exam_pass:
-        scene bg room
-        show claro
-        c "u passed the exam"
-        jump date_ask
 
     label date_ask:
         scene bg room
