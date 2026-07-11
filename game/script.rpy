@@ -94,7 +94,11 @@ label start:
 
     c "Yeah, okay, nice talk."
 
+    show claro mnormal
+
     p "W-WAIT! Wait- sorry. Do you need anything?"
+
+    show claro enormal bhuh mopen
 
     c "Before that, you okay?"
 
