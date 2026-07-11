@@ -11,7 +11,7 @@ default points_study = 0
 
 label start:
 
-    scene bg room
+    scene bg classroom
 
     "Ah... college. You've been studying in this institution as an art student for a year now."
     "Here, you have introduced yourself countless times throughout your varied classes."
@@ -68,7 +68,9 @@ label start:
 
     c "[playername]. You've been staring into space for like, 5 minutes now."
 
-    scene bg room with dissolve
+    scene bg classroom with dissolve:
+        blur 0
+        linear 1 blur 6
 
     show claro bhuh esmile mnormal with dissolve
 
