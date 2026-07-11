@@ -292,8 +292,8 @@ screen navigation():
     vbox:
         style_prefix "navigation"
 
-        xpos gui.navigation_xpos
-        yalign 0.5
+        xpos  0.7
+        yalign 0.35
 
         spacing gui.navigation_spacing
 
@@ -356,6 +356,7 @@ style navigation_button_text:
 screen main_menu():
 
     ## This ensures that any other menu screen is replaced.
+
     tag menu
 
     add gui.main_menu_background
@@ -389,7 +390,6 @@ style main_menu_version is main_menu_text
 style main_menu_frame:
     xsize 420
     yfill True
-
     #background "gui/overlay/main_menu.png"
 
 style main_menu_vbox:
