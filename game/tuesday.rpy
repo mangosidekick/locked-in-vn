@@ -36,7 +36,7 @@ label tuesday:
             "no study point":
                 c "ok"
 
-        c "favor stuff"
+    label favor_tuesday:
 
         menu:
             "+ favor point":

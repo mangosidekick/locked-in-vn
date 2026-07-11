@@ -7,8 +7,16 @@ transform alpha_dissolve:
 
 screen countdown:
     timer 0.01 repeat True action If(time > 0, true=SetVariable('time', time - 0.01), false=[Hide('countdown'), Jump(timer_jump)])
-    
-    bar value time range timer_range xalign 0.5 yalign 0.9 xmaximum 300 at alpha_dissolve # This is the timer bar.
+
+    bar:
+        value time 
+        range timer_range 
+        xalign 0.5 
+        yalign 0.9 
+        xmaximum 500 at alpha_dissolve
+        # ymaximum 60
+        # left_bar "timer1.png"
+        # right_bar "timer2.png"
 
 init:
     $ timer_range = 0
