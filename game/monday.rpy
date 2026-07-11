@@ -13,65 +13,31 @@ label monday:
         "no study":
             jump after_monday
 
-    label study_monday:
+label study_monday:
 
-        $ time = 5
-        $ timer_range = 5.5
-        $ timer_jump = 'study_monday_slow1'
+    $ time = 5
+    $ timer_range = 5.5
+    $ timer_jump = 'menu1_slow'
 
-        c "This is the first monday question"
-        show screen countdown
-        menu:
-            "answer 1":
-                $ points_study += 1
-                c "ayee you got this right"
-
-            "answer 2":
-                c "oop this is wrong"
-
-            "answer 3":
-                c "oop this is wrong"
-
-                label study_monday_slow1:
-                    c "Time's up!"
-            # # # # # # 
-        $ time = 5
-        $ timer_range = 5.5
-        $ timer_jump = 'study_monday_slow2'
-
-        c "This is the second monday question"
-        show screen countdown
-        menu:
-            "answer 1":
-                c "oop this is wrong"
-            "answer 2":
-                $ points_study += 1
-                c "ayee you got this right"
-            "answer 3":
-                c "oop this is wrong"
-
-                label study_monday_slow2:
-                    c "Take your time? Lmao?"
-            # # # # # #
-        $ time = 5
-        $ timer_range = 5.5
-        $ timer_jump = 'study_monday_slow3'
-
-        c "This is the third monday question"
-        show screen countdown
-        menu:
-            "answer 1":
-                $ points_study += 1
-                c "ayee you got this right"
-
-            "answer 2":
-                c "oop this is wrong"
-
-            "answer 3":
-                c "oop this is wrong"
-
-                label study_monday_slow3:
-                    c "It's so joever"
+    
+    show screen countdown
+    menu:
+        "Choice 1":
+            hide screen countdown
+            c "You chose 'Choice 1'"
+            jump menu1_end
+        "Choice 2":
+            hide screen countdown
+            c "You chose 'Choice 2'"
+            jump menu1_end
+   
+label menu1_slow:
+    c "You didn't choose anything."
+    jump menu2
+    
+label menu1_end:
+    c "Anyway, let's do something else."
+    jump menu2
 
     label favor_monday:
 
