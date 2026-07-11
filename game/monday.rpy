@@ -33,11 +33,9 @@ label study_monday:
    
 label menu1_slow:
     c "You didn't choose anything."
-    jump menu2
     
 label menu1_end:
     c "Anyway, let's do something else."
-    jump menu2
 
     label favor_monday:
 
