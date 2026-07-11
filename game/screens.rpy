@@ -289,11 +289,12 @@ style quick_button_text:
 
 screen navigation():
 
+
     vbox:
         style_prefix "navigation"
 
-        xpos  0.7
-        yalign 0.35
+        xpos gui.navigation_xpos
+        yalign 0.5
 
         spacing gui.navigation_spacing
 
@@ -335,6 +336,11 @@ screen navigation():
             ## Web.
             textbutton _("Quit") action Quit(confirm=not main_menu)
 
+        if renpy.get_screen("main_menu"):
+            xpos 0.7
+            yalign 0.35
+
+
 
 style navigation_button is gui_button
 style navigation_button_text is gui_button_text
@@ -374,8 +380,8 @@ screen main_menu():
         vbox:
             style "main_menu_vbox"
 
-            text "[config.name!t]":
-                style "main_menu_title"
+            #text "[config.name!t]":
+                #style "main_menu_title"
 
             text "[config.version]":
                 style "main_menu_version"
@@ -423,6 +429,7 @@ screen game_menu(title, scroll=None, yinitial=0.0, spacing=0):
     style_prefix "game_menu"
 
     if main_menu:
+        
         add gui.main_menu_background
     else:
         add gui.game_menu_background
@@ -477,6 +484,7 @@ screen game_menu(title, scroll=None, yinitial=0.0, spacing=0):
                     transclude
 
     use navigation
+
 
     textbutton _("Return"):
         style "return_button"
