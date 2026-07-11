@@ -14,9 +14,9 @@ screen countdown:
         xalign 0.5 
         yalign 0.9 
         xmaximum 500 at alpha_dissolve
-        # ymaximum 60
-        # left_bar "timer1.png"
-        # right_bar "timer2.png"
+        ymaximum 60
+        left_bar "timer_left.png"
+        right_bar "timer_right.png"
 
 init:
     $ timer_range = 0
