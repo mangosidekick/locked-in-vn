@@ -62,7 +62,7 @@ label start:
 
     # DRAW CG HERE!!!
 
-    scene claro_classroom with dissolve
+    scene cg_classroom with dissolve
 
     c "Earth to Captain [surname], I repeat, Earth to Captain [surname]?"
 
