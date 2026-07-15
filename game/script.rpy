@@ -107,7 +107,7 @@ label start:
     show claro bnormal enormal mnormal
     menu:
         "Just thinking about finals season.":
-            p "I need to lock in next week, I haven't been able to catch up."
+            p "Gotta focus on studying next week."
             show claro eclosed_2 mscowl bmad
             c "Ugh... don't even get me started."
             p "Well, what's up with you?"
@@ -116,20 +116,156 @@ label start:
             show claro bmad esquint msmile_open
             c "Riiight. You're up to something. "
             p "Hmm, maybe."
+
+            show claro esmile bmad mpout
+
             c "You're always up to something."
             p "No comment, so what's up with you?"
+        
+        "I kind of don't want to deal with finals...":
+            show claro bmad mfrown elid_away
 
-    show claro
+            c "Ugh, for real. I just want to get back to ACTUALLY drawing again."
+
+            show claro enormal bnormal
+
+            p "I know, right? So, what's up with you?"
+
+    show claro bnormal mopen eaway 
     c "Uh... so..."
-    show claro
+    show claro bmad elid_away mopen:
+        zoom 1.2
+        yalign 0.005
     c "I kind of. Sort of."
-    show claro
-    c "NEED HELP STUDYING. PLEASE."
+    show claro bsad eclosed_1 sweat mopen_wide:
+        zoom 1.4
+        yalign 0.005
+    c "NEED HELP STUDYING."
+    show claro eshock bmad:
+        zoom 1.8
+        yalign 0.005
+        linear 0.05 xoffset -5 
+        linear 0.05 xoffset +5
+        repeat 2
+    c "{b}PLEASE.{/b}"
+    show claro eshock mnormal -sweat:
+        zoom 1.0
+    p "..."
 
+    "He clenches your shoulders firmly. His look is desperate, dire even."
+
+    p "What the hell happened?"
+    show claro bsad eclosed_1 mopen
+    c "NOTHING! Nothing happened."
+    show claro mopen_wide eclosed_1
+    c "I haven't been able to focus in class for the past few weeks, and I've got so many activities due."
+    show claro eshock mscowl bmad
+    c "I am SO cooked."
+
+    menu:
+        "And you need my help?":
+            show claro bsad enormal mopen
+            c "Yes."
+            show claro enormal mfrown bsad
+            p "Why?"
+        "Damn. Good luck with that.":
+            show claro eclosed_2 bsad mopen_wide sweat
+            c "[playername] please I am BEGGING."
+            show claro eclosed_2 bsad mnormal sweat
+            p "Can't you study on your own just fine?"
+
+        "Oh good, I'm cooked too.":
+            show claro mopen_wide bsad esquint
+
+            c "Shit, really?"
+            p "Yeah. So why me specifically?"
     
+    show claro bhappy enormal mopen -sweat
+    c "Well, I feel like I absorb information better with you around!"
 
+    show claro enormal msmile_small
+
+    p "Well, it doesn't hurt to have a study buddy."
+
+    show claro bnormal
+
+    p "We've only got one week to study though..."
+
+    show claro ewink bhuh msmile_big
+
+    c "That's fine, I'm a master crammer."
+
+    show claro enormal msmile_small bnormal
+
+    p "Ah, and we planned to do our Photography final next Wednesday."
+
+    show claro msmile_open bmad esmile
+
+    c "Exactly. Why not spend the rest of the week studying together, too?"
+
+    show claro msmile_big
+
+    p "Alright, then. Want to reserve a study room?"
+
+    show claro eclosed_2 bhappy msmile_open
+
+    c "I reserved a room for the whole week actually."
+
+    show claro msmile_small
+
+    p "The whole week?!"
+
+    show claro bmad esquint mopen
+
+    c "Yes. I'm locked in for this, for once, for real."
+
+    show claro elid_away bnormal mopen_wide
+
+    c "I'll be in big trouble if I fail."
+    
+    show claro enormal mnormal bmad
+
+    "He's incredibly determined to catch up with his studies, and it's rubbing off on you."
+
+    menu:
+
+        "Then let's do it! We'll ace this.":
+            show claro bhappy eclosed_1 msmile_open
+
+            c "YES. You've always got my back."
+
+            show claro esmile
+
+            c "Thank you."
+
+            show claro bnormal msmile_small
+
+            c "I definitely owe you something for this."
+
+        "Fine, I suppose it'll easier to focus with you.":
+            show claro bhappy esmile msmile_small
+
+            c "Perfect, thank you so much."
+
+            show claro msmile_open eclosed_1 bhuh
+
+            c "I owe you one, you're a big help y'know."
+
+        "Welp. We gotta do what we gotta do.":
+            show claro esquint msmile_open bmad
+
+            c "Exactly. We'll get through this together."
+
+            show claro msmile_small
+
+            p "And together we are stronger."
+
+            show claro msmile_open eclosed_1 bhappy
+
+            c "That's what's up! We got this. Trust."
 
     "Your professor arrives, marking the end of your conversation. The next week is the perfect opportunity to get to know Claro a little more..."
+    "But studies come first."
 
     label calendar_select:
     menu:
