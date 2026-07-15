@@ -30,6 +30,7 @@ layeredimage claro:
         attribute eshock
         attribute eaway
         attribute elid
+        attribute elid_away
         attribute esquint
         attribute eclosed_1
         attribute eclosed_2
@@ -45,6 +46,7 @@ layeredimage claro:
         attribute mscowl
         attribute mfrown
         attribute mtongue
+        attribute mpout
 
     #hair
     group hair:

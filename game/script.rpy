@@ -104,6 +104,31 @@ label start:
 
     c "Before that, you okay?"
 
+    show claro bnormal enormal mnormal
+    menu:
+        "Just thinking about finals season.":
+            p "I need to lock in next week, I haven't been able to catch up."
+            show claro eclosed_2 mscowl bmad
+            c "Ugh... don't even get me started."
+            p "Well, what's up with you?"
+
+        "Just thinking about you.":
+            show claro bmad esquint msmile_open
+            c "Riiight. You're up to something. "
+            p "Hmm, maybe."
+            c "You're always up to something."
+            p "No comment, so what's up with you?"
+
+    show claro
+    c "Uh... so..."
+    show claro
+    c "I kind of. Sort of."
+    show claro
+    c "NEED HELP STUDYING. PLEASE."
+
+    
+
+
     "Your professor arrives, marking the end of your conversation. The next week is the perfect opportunity to get to know Claro a little more..."
 
     label calendar_select:
