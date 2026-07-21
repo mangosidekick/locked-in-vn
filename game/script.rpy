@@ -115,7 +115,7 @@ label start:
         "Just thinking about you.":
             show claro bmad esquint msmile_open
             c "Riiight. You're up to something. "
-            p "Hmm, maybe."
+            p "Hmm, am I?"
 
             show claro esmile bmad mpout
 
