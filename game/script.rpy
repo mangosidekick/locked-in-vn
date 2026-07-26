@@ -90,7 +90,7 @@ label start:
     
     show claro hnormal onormal bmad mfrown esquint
     
-    "But even though it's been a year already, it feels like you don't know Claro as much as you'd have hoped..."
+    "But even though it's been a year already, you feel like you don't know Claro as much as you'd have hoped..."
 
     show claro hnormal onormal esmile mopen_wide bmad
 
