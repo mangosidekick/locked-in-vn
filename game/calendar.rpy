@@ -28,7 +28,7 @@ screen calendarView():
     imagebutton:
         xpos 305
         ypos 484
-        auto "calendar_highlight_%s.png"
+        auto "images/calendar/calendar_highlight_%s.png"
         action [Show("choiceButtons"), 
                 SetVariable("monday_highlight", True),
                 SetVariable("tuesday_highlight", False),
@@ -40,7 +40,7 @@ screen calendarView():
     imagebutton:
         xpos 426
         ypos 484
-        auto "calendar_highlight_%s.png"
+        auto "images/calendar/calendar_highlight_%s.png"
         action [Show("choiceButtons"), 
                 SetVariable("monday_highlight", False),
                 SetVariable("tuesday_highlight", True),
@@ -53,7 +53,7 @@ screen calendarView():
     imagebutton:
         xpos 1357
         ypos 902
-        auto "calendar_proceed_%s.png"
+        auto "images/calendar/calendar_proceed_%s.png"
         sensitive (monday_clicked and tuesday_clicked)
         action Jump("proceed")
 
@@ -66,7 +66,7 @@ screen choiceButtons():
         imagebutton:
             xpos 1243
             ypos 657
-            auto "calendar_study_%s.png"
+            auto "images/calendar/calendar_study_%s.png"
             action [SetVariable("monday_study", True),
                     SetVariable ("monday_chill", False),
                     SetVariable("monday_clicked", True)]
@@ -74,7 +74,7 @@ screen choiceButtons():
         imagebutton:
             xpos 1624
             ypos 652
-            auto "calendar_chill_%s.png"
+            auto "images/calendar/calendar_chill_%s.png"
             action [SetVariable("monday_study", False),
                     SetVariable ("monday_chill", True),
                     SetVariable("monday_clicked", True)]
@@ -83,7 +83,7 @@ screen choiceButtons():
         imagebutton:
             xpos 1243
             ypos 657
-            auto "calendar_study_%s.png"
+            auto "images/calendar/calendar_study_%s.png"
             action [SetVariable("tuesday_study", True),
                     SetVariable ("tuesday_chill", False),
                     SetVariable("tuesday_clicked", True)]
@@ -91,7 +91,7 @@ screen choiceButtons():
         imagebutton:
             xpos 1624
             ypos 652
-            auto "calendar_chill_%s.png"
+            auto "images/calendar/calendar_chill_%s.png"
             action [SetVariable("tuesday_study", False),
                     SetVariable ("tuesday_chill", True),
                     SetVariable("tuesday_clicked", True)]
@@ -99,20 +99,20 @@ screen choiceButtons():
 
 ##marker display
     if monday_study:
-        add "calendar_marker_study.png":
+        add "images/calendar/calendar_marker_study.png":
             xpos 317
             ypos 563
     if monday_chill:
-        add "calendar_marker_chill.png":
+        add "images/calendar/calendar_marker_chill.png":
             xpos 317
             ypos 563
 
     if tuesday_study:
-        add "calendar_marker_study.png":
+        add "images/calendar/calendar_marker_study.png":
             xpos 430
             ypos 563
     if tuesday_chill:
-        add "calendar_marker_chill.png":
+        add "images/calendar/calendar_marker_chill.png":
             xpos 430
             ypos 563
 
@@ -129,3 +129,9 @@ label calendar:
     show screen calendarView with dissolve
 
     $ renpy.pause(hard=True)
+
+label proceed:
+    jump monday
+
+
+

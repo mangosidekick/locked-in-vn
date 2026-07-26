@@ -267,14 +267,4 @@ label start:
     "Your professor arrives, marking the end of your conversation. The next week is the perfect opportunity to get to know Claro a little more..."
     "But studies come first."
 
-    label calendar_select:
-    menu:
-        "Monday":
-            jump monday
-            
-
-
-
-
-    # This ends the game.
-    return
+    jump calendar
