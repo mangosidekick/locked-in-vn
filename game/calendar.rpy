@@ -1,0 +1,131 @@
+## choice button (this makes the proceed button be clickable after you press all of the dates im lowk proud of this)
+default show_choice_buttons = False
+
+## clicked day status
+default monday_clicked = False
+default tuesday_clicked = False
+
+## study status
+default monday_study = False
+default tuesday_study = False
+
+## chill status
+default monday_chill = False
+default tuesday_chill = False
+
+## day highlight status
+default monday_highlight = False
+default tuesday_highlight = False
+
+## day marker status
+default monday_mark = False
+default tuesday_mark = False
+
+
+screen calendarView():
+
+    #monday
+    imagebutton:
+        xpos 305
+        ypos 484
+        auto "calendar_highlight_%s.png"
+        action [Show("choiceButtons"), 
+                SetVariable("monday_highlight", True),
+                SetVariable("tuesday_highlight", False),
+                SetVariable("monday_mark", True),
+                SetVariable("tuesday_mark", False),
+                SelectedIf(monday_highlight == True)
+                ]
+    #tuesday
+    imagebutton:
+        xpos 426
+        ypos 484
+        auto "calendar_highlight_%s.png"
+        action [Show("choiceButtons"), 
+                SetVariable("monday_highlight", False),
+                SetVariable("tuesday_highlight", True),
+                SetVariable("monday_mark", False),
+                SetVariable("tuesday_mark", True),
+                SelectedIf(tuesday_highlight == True)
+                ]
+
+    #proceed+
+    imagebutton:
+        xpos 1357
+        ypos 902
+        auto "calendar_proceed_%s.png"
+        sensitive (monday_clicked and tuesday_clicked)
+        action Jump("proceed")
+
+    
+
+screen choiceButtons():
+
+## monday
+    if monday_mark:
+        imagebutton:
+            xpos 1243
+            ypos 657
+            auto "calendar_study_%s.png"
+            action [SetVariable("monday_study", True),
+                    SetVariable ("monday_chill", False),
+                    SetVariable("monday_clicked", True)]
+            
+        imagebutton:
+            xpos 1624
+            ypos 652
+            auto "calendar_chill_%s.png"
+            action [SetVariable("monday_study", False),
+                    SetVariable ("monday_chill", True),
+                    SetVariable("monday_clicked", True)]
+## tuesday
+    if tuesday_mark:
+        imagebutton:
+            xpos 1243
+            ypos 657
+            auto "calendar_study_%s.png"
+            action [SetVariable("tuesday_study", True),
+                    SetVariable ("tuesday_chill", False),
+                    SetVariable("tuesday_clicked", True)]
+            
+        imagebutton:
+            xpos 1624
+            ypos 652
+            auto "calendar_chill_%s.png"
+            action [SetVariable("tuesday_study", False),
+                    SetVariable ("tuesday_chill", True),
+                    SetVariable("tuesday_clicked", True)]
+
+
+##marker display
+    if monday_study:
+        add "calendar_marker_study.png":
+            xpos 317
+            ypos 563
+    if monday_chill:
+        add "calendar_marker_chill.png":
+            xpos 317
+            ypos 563
+
+    if tuesday_study:
+        add "calendar_marker_study.png":
+            xpos 430
+            ypos 563
+    if tuesday_chill:
+        add "calendar_marker_chill.png":
+            xpos 430
+            ypos 563
+
+label calendar:
+
+    $ _skipping = False
+
+    scene calendar_bg with dissolve
+
+    "Alright, time to schedule my week."
+
+    scene calendar_bg
+
+    show screen calendarView with dissolve
+
+    $ renpy.pause(hard=True)
