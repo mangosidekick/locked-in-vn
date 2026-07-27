@@ -134,8 +134,8 @@ screen calendarView():
 
     #proceed
     imagebutton:
-        xpos 1357
-        ypos 902
+        xpos 699
+        ypos 800
         auto "images/calendar/calendar_proceed_%s.png"
         sensitive (monday_clicked and tuesday_clicked and thursday_clicked and friday_clicked and saturday_clicked)
         action Jump("proceed")
