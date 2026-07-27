@@ -237,52 +237,58 @@ screen choiceButtons():
     #monday
     if monday_study:
         add "images/calendar/calendar_marker_study.png":
-            xpos 317
-            ypos 563
+            xpos 246
+            ypos 650
     if monday_chill:
         add "images/calendar/calendar_marker_chill.png":
-            xpos 317
-            ypos 563
+            xpos 246
+            ypos 650
 
     #tuesday
     if tuesday_study:
         add "images/calendar/calendar_marker_study.png":
-            xpos 430
-            ypos 563
+            xpos 340
+            ypos 615
+            rotate 30
     if tuesday_chill:
         add "images/calendar/calendar_marker_chill.png":
-            xpos 430
-            ypos 563
+            xpos 340
+            ypos 615
+            rotate 30
 
     #thursday
     if thursday_study:
         add "images/calendar/calendar_marker_study.png":
-            xpos 599
-            ypos 700
+            xpos 615
+            ypos 560
+            rotate 30
     if thursday_chill:
         add "images/calendar/calendar_marker_chill.png":
-            xpos 599
-            ypos 700
+            xpos 615
+            ypos 560
+            rotate 30
 
     #friday
     if friday_study:
         add "images/calendar/calendar_marker_study.png":
-            xpos 660
-            ypos 750
+            xpos 790
+            ypos 550
     if friday_chill:
         add "images/calendar/calendar_marker_chill.png":
-            xpos 660
-            ypos 750
+            xpos 790
+            ypos 550
 
     #saturday
     if saturday_study:
         add "images/calendar/calendar_marker_study.png":
-            xpos 780
-            ypos 600
+            xpos 890
+            ypos 510
+            rotate 30
     if saturday_chill:
         add "images/calendar/calendar_marker_chill.png":
-            xpos 780
-            ypos 600
+            xpos 890
+            ypos 510
+            rotate 30
 
 label calendar:
 
@@ -290,7 +296,11 @@ label calendar:
 
     scene calendar_bg with dissolve
 
-    "Alright, time to schedule my week."
+    p "Alright, time to decide."
+    c "Let's be sure to take days off though, okay?"
+    c "We can like, hang out and stuff..."
+    p "M'kay, but we're studying too of course."
+    c "Of course! Yeah."
 
     scene calendar_bg
 

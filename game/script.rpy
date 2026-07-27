@@ -263,8 +263,8 @@ label start:
             show claro msmile_open eclosed_1 bhappy
 
             c "That's what's up! We got this. Trust."
-
+            
+    "The both of you agreed to meet up later to set up your schedule."
     "Your professor arrives, marking the end of your conversation. The next week is the perfect opportunity to get to know Claro a little more..."
-    "But studies come first."
 
     jump calendar
