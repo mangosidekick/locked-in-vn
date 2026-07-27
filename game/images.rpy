@@ -43,6 +43,7 @@ layeredimage claro:
         attribute msmile_open
         attribute mopen
         attribute mopen_wide
+        attribute mopen_big
         attribute mscowl
         attribute mfrown
         attribute mtongue

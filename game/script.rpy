@@ -137,25 +137,28 @@ label start:
         zoom 1.2
         yalign 0.005
     c "I kind of. Sort of."
-    show claro bsad eclosed_1 sweat mopen_wide:
+    show claro bsad  eshock sweat mopen_wide:
         zoom 1.4
         yalign 0.005
     c "NEED HELP STUDYING."
-    show claro eshock bmad:
+
+    show claro eclosed_1 bmad mopen_big:
         zoom 1.8
         yalign 0.005
         linear 0.05 xoffset -5 
         linear 0.05 xoffset +5
         repeat 2
+
     c "{b}PLEASE.{/b}"
     show claro eshock mnormal -sweat:
         zoom 1.0
     p "..."
-
+    
+    show claro eshock mnormal -sweat
     "He clenches your shoulders firmly. His look is desperate, dire even."
 
     p "What the hell happened?"
-    show claro bsad eclosed_1 mopen
+    show claro bsad eclosed_1 mopen_wide
     c "NOTHING! Nothing happened."
     show claro mopen_wide eclosed_1
     c "I haven't been able to focus in class for the past few weeks, and I've got so many activities due."
