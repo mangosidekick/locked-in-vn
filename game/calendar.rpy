@@ -134,7 +134,7 @@ screen calendarView():
 
     #proceed
     imagebutton:
-        xpos 699
+        xpos 600
         ypos 800
         auto "images/calendar/calendar_proceed_%s.png"
         sensitive (monday_clicked and tuesday_clicked and thursday_clicked and friday_clicked and saturday_clicked)
@@ -147,16 +147,16 @@ screen choiceButtons():
 ## monday
     if monday_mark:
         imagebutton:
-            xpos 1243
-            ypos 657
+            xpos 1034
+            ypos 11
             auto "images/calendar/calendar_study_%s.png"
             action [SetVariable("monday_study", True),
                     SetVariable ("monday_chill", False),
                     SetVariable("monday_clicked", True)]
             
         imagebutton:
-            xpos 1624
-            ypos 652
+            xpos 1400
+            ypos 444
             auto "images/calendar/calendar_chill_%s.png"
             action [SetVariable("monday_study", False),
                     SetVariable ("monday_chill", True),
@@ -164,16 +164,16 @@ screen choiceButtons():
 ## tuesday
     if tuesday_mark:
         imagebutton:
-            xpos 1243
-            ypos 657
+            xpos 1034
+            ypos 11
             auto "images/calendar/calendar_study_%s.png"
             action [SetVariable("tuesday_study", True),
                     SetVariable ("tuesday_chill", False),
                     SetVariable("tuesday_clicked", True)]
             
         imagebutton:
-            xpos 1624
-            ypos 652
+            xpos 1400
+            ypos 444
             auto "images/calendar/calendar_chill_%s.png"
             action [SetVariable("tuesday_study", False),
                     SetVariable ("tuesday_chill", True),
@@ -182,16 +182,16 @@ screen choiceButtons():
 ## thursday
     if thursday_mark:
         imagebutton:
-            xpos 1243
-            ypos 657
+            xpos 1034
+            ypos 11
             auto "images/calendar/calendar_study_%s.png"
             action [SetVariable("thursday_study", True),
                     SetVariable ("thursday_chill", False),
                     SetVariable("thursday_clicked", True)]
             
         imagebutton:
-            xpos 1624
-            ypos 652
+            xpos 1400
+            ypos 444
             auto "images/calendar/calendar_chill_%s.png"
             action [SetVariable("thursday_study", False),
                     SetVariable ("thursday_chill", True),
@@ -200,16 +200,16 @@ screen choiceButtons():
 ## friday
     if friday_mark:
         imagebutton:
-            xpos 1243
-            ypos 657
+            xpos 1034
+            ypos 11
             auto "images/calendar/calendar_study_%s.png"
             action [SetVariable("friday_study", True),
                     SetVariable ("friday_chill", False),
                     SetVariable("friday_clicked", True)]
             
         imagebutton:
-            xpos 1624
-            ypos 652
+            xpos 1400
+            ypos 444
             auto "images/calendar/calendar_chill_%s.png"
             action [SetVariable("friday_study", False),
                     SetVariable ("friday_chill", True),
@@ -218,16 +218,16 @@ screen choiceButtons():
 ## saturday
     if saturday_mark:
         imagebutton:
-            xpos 1243
-            ypos 657
+            xpos 1034
+            ypos 11
             auto "images/calendar/calendar_study_%s.png"
             action [SetVariable("saturday_study", True),
                     SetVariable ("saturday_chill", False),
                     SetVariable("saturday_clicked", True)]
             
         imagebutton:
-            xpos 1624
-            ypos 652
+            xpos 1400
+            ypos 444
             auto "images/calendar/calendar_chill_%s.png"
             action [SetVariable("saturday_study", False),
                     SetVariable ("saturday_chill", True),
@@ -298,7 +298,7 @@ label calendar:
 
     p "Alright, time to decide."
     c "Let's be sure to take days off though, okay?"
-    c "We can like, hang out and stuff..."
+    c "We can like, chill out and stuff..."
     p "M'kay, but we're studying too of course."
     c "Of course! Yeah."
 
