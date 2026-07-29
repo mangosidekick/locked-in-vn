@@ -1,74 +1,21 @@
 label tuesday:
 
-    scene bg room
-
+    scene bg classroom
+    
     show claro
 
-    c "This is tuesday"
+    "it's tuesday"
 
-    menu:
-        "study":
-            "study yes"
-            jump study_tuesday
-        "no study":
-            jump after_tuesday
+    if tuesday_study == True:
+            label tuesday_study:
 
-    label study_tuesday:
+                "tuesday study"
 
-        menu:
-            "+ study point":
-                $ points_study += 1
+                jump wednesday
 
-            "no study point":
-                c "ok"
+    elif tuesday_chill == True:
+            label tuesday_chill:
 
-        menu:
-            "+ study point":
-                $ points_study += 1
+                "tuesday chill"
 
-            "no study point":
-                c "ok"
-
-        menu:
-            "+ study point":
-                $ points_study += 1
-
-            "no study point":
-                c "ok"
-
-    label favor_tuesday:
-
-        menu:
-            "+ favor point":
-                $ points_favor += 1
-
-            "no favor point":
-                c "lol"
-
-            "no favor point":
-                c "ok"
-
-        menu:
-            "+ favor point":
-                $ points_favor += 1
-
-            "no favor point":
-                c "lol"
-
-            "no favor point":
-                c "ok"
-
-        menu:
-            "+ favor point":
-                $ points_favor += 1
-
-            "no favor point":
-                c "lol"
-
-            "no favor point":
-                c "ok"
-
-    label after_tuesday:
-        menu:
-            "Go to next day":
                 jump wednesday

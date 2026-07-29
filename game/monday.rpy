@@ -2,7 +2,7 @@ label monday:
 
     hide screen choiceButtons 
     hide screen calendarView
-    scene bg room
+    scene bg classroom
     with dissolve
     
     show claro

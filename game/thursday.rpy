@@ -1,26 +1,21 @@
 label thursday:
 
-    scene bg room
-
+    scene bg classroom
+    
     show claro
 
-    c "This is thursday"
+    "it's thursday"
 
-    menu:
-        "pic":
-            "pic yes"
-            jump study_thursday
-        "no pic":
-            jump after_thursday
+    if thursday_study == True:
+            label thursday_study:
 
-    label study_thursday:
+                "thursday study"
 
-        menu:
-            "+ pics with claro":
-                $ points_study += 3
-                $ points_favor += 3
+                jump friday
 
-    label after_thursday:
-        menu:
-            "Go to next day":
+    elif thursday_chill == True:
+            label thursday_chill:
+
+                "thursday chill"
+
                 jump friday
