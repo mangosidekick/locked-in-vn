@@ -123,11 +123,11 @@ label start:
             p "No comment, so what's up with you?"
         
         "I kind of don't want to deal with finals...":
-            show claro bmad mfrown elid_away
+            show claro bmad elid_away mopen_wide
 
             c "Ugh, for real. I just want to get back to ACTUALLY drawing again."
 
-            show claro enormal bnormal
+            show claro enormal bnormal mnormal
 
             p "I know, right? So, what's up with you?"
 
@@ -200,7 +200,7 @@ label start:
 
     show claro enormal msmile_small bnormal
 
-    p "Ah, and we planned to do our Photography final next Wednesday."
+    p "Ah well, we did plan to do our Photography final next Wednesday..."
 
     show claro msmile_open bmad esmile
 

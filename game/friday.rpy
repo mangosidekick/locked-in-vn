@@ -5,17 +5,164 @@ label friday:
     show claro
 
     "it's friday"
+    
+    # STUDY PORTION
 
     if friday_study == True:
             label friday_study:
 
                 "friday study"
+                $ time = 5
+                $ timer_range = 5.5
+                $ timer_jump = 'friday_slow_1'
 
-                jump saturday
+                show screen countdown
+                menu:
+                    "Answer 1":
+                        hide screen countdown
+                        c "You chose 'Choice 1'"
+                        jump friday_right1
+
+                    "Answer 2":
+                        hide screen countdown
+                        c "You chose 'Choice 2'"
+                        jump friday_wrong1
+
+                    "Answer 3":
+                        hide screen countdown
+                        c "You chose 'Choice 3'"
+                        jump friday_wrong1
+
+                        label friday_slow_1:
+                            c "No answer? Okay."
+                            jump study_friday2
+
+    
+                        label friday_right1:
+                            c "Yeah, that's right!"
+                            #add dialogue
+                            jump study_friday2
+
+                        label friday_wrong1:
+                            c "Nope."
+                            #add dialogue
+                            jump study_friday2
+
+
+                        # # # # # #
+
+                        label study_friday2:
+                            $ time = 5
+                            $ timer_range = 5.5
+                            $ timer_jump = 'friday_slow_2'
+                            show screen countdown
+                            menu:
+                                "Answer 1":
+                                    hide screen countdown
+                                    c "You chose 'Choice 1'"
+                                    jump friday_wrong2
+
+                                "Answer 2":
+                                    hide screen countdown
+                                    c "You chose 'Choice 2'"
+                                    jump friday_right2
+
+                                "Answer 3":
+                                    hide screen countdown
+                                    c "You chose 'Choice 3'"
+                                    jump friday_wrong2
+                        
+                        label friday_slow_2:
+                            c "Time's up."
+                            jump study_friday3
+                            
+                        label friday_right2:
+                            c "Yeah, that's right!"
+                            #add dialogue
+                            jump study_friday3
+
+                        label friday_wrong2:
+                            c "Ah, that's wrong."
+                            #add dialogue
+                            jump study_friday3
+
+                        # # # # # #
+
+                        label study_friday3:
+                            $ time = 5
+                            $ timer_range = 5.5
+                            $ timer_jump = 'friday_slow_3'
+                            show screen countdown
+                            menu:
+                                "Answer 1":
+                                    hide screen countdown
+                                    c "You chose 'Choice 1'"
+                                    jump friday_wrong3
+
+                                "Answer 2":
+                                    hide screen countdown
+                                    c "You chose 'Choice 2'"
+                                    jump friday_right3
+
+                                "Answer 3":
+                                    hide screen countdown
+                                    c "You chose 'Choice 3'"
+                                    jump friday_wrong3
+                        
+                        label friday_slow_3:
+                            c "Took too long."
+                            jump friday_done
+
+                        label friday_right3:
+                            c "Oh nice, you got that one."
+                            #add dialogue
+                            jump friday_done
+
+                        label friday_wrong3:
+                            c "Oof, wrong."
+                            #add dialogue
+                            jump friday_done
+
+    # CHILL PORTION
 
     elif friday_chill == True:
             label friday_chill:
 
                 "friday chill"
+                c "oh wow ur chilling w me today yay."
 
-                jump saturday
+                menu:
+                    "+ favor point":
+                        $ points_favor += 1
+
+                    "no favor point":
+                        c "lol"
+
+                    "no favor point":
+                        c "ok"
+
+                menu:
+                    "+ favor point":
+                        $ points_favor += 1
+
+                    "no favor point":
+                        c "lol"
+
+                    "no favor point":
+                        c "ok"
+
+                menu:
+                    "+ favor point":
+                        $ points_favor += 1
+
+                    "no favor point":
+                        c "lol"
+
+                    "no favor point":
+                        c "ok"
+
+                jump friday_done
+
+label friday_done:
+    "friday is done yay"
+    jump saturday
