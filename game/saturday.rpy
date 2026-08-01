@@ -7,157 +7,157 @@ label saturday:
     "it's saturday"
 
     if saturday_study == True:
-            label saturday_study:
+        label saturday_study:
 
-                "saturday study"
-                $ time = 5
-                $ timer_range = 5.5
-                $ timer_jump = 'saturday_slow_1'
+            "saturday study"
+            $ time = 5
+            $ timer_range = 5.5
+            $ timer_jump = 'saturday_slow_1'
 
-                show screen countdown
-                menu:
-                    "Answer 1":
-                        hide screen countdown
-                        c "You chose 'Choice 1'"
-                        jump saturday_right1
+            show screen countdown
+            menu:
+                "Answer 1":
+                    hide screen countdown
+                    c "You chose 'Choice 1'"
+                    jump saturday_right1
 
-                    "Answer 2":
-                        hide screen countdown
-                        c "You chose 'Choice 2'"
-                        jump saturday_wrong1
+                "Answer 2":
+                    hide screen countdown
+                    c "You chose 'Choice 2'"
+                    jump saturday_wrong1
 
-                    "Answer 3":
-                        hide screen countdown
-                        c "You chose 'Choice 3'"
-                        jump saturday_wrong1
+                "Answer 3":
+                    hide screen countdown
+                    c "You chose 'Choice 3'"
+                    jump saturday_wrong1
 
-                        label saturday_slow_1:
-                            c "No answer? Okay."
-                            jump study_saturday2
-
-    
-                        label saturday_right1:
-                            c "Yeah, that's right!"
-                            #add dialogue
-                            jump study_saturday2
-
-                        label saturday_wrong1:
-                            c "Nope."
-                            #add dialogue
-                            jump study_saturday2
+                    label saturday_slow_1:
+                        c "No answer? Okay."
+                        jump study_saturday2
 
 
-                        # # # # # #
+                    label saturday_right1:
+                        c "Yeah, that's right!"
+                        #add dialogue
+                        jump study_saturday2
 
-                        label study_saturday2:
-                            $ time = 5
-                            $ timer_range = 5.5
-                            $ timer_jump = 'saturday_slow_2'
-                            show screen countdown
-                            menu:
-                                "Answer 1":
-                                    hide screen countdown
-                                    c "You chose 'Choice 1'"
-                                    jump saturday_wrong2
+                    label saturday_wrong1:
+                        c "Nope."
+                        #add dialogue
+                        jump study_saturday2
 
-                                "Answer 2":
-                                    hide screen countdown
-                                    c "You chose 'Choice 2'"
-                                    jump saturday_right2
 
-                                "Answer 3":
-                                    hide screen countdown
-                                    c "You chose 'Choice 3'"
-                                    jump saturday_wrong2
+                    # # # # # #
+
+                    label study_saturday2:
+                        $ time = 5
+                        $ timer_range = 5.5
+                        $ timer_jump = 'saturday_slow_2'
+                        show screen countdown
+                        menu:
+                            "Answer 1":
+                                hide screen countdown
+                                c "You chose 'Choice 1'"
+                                jump saturday_wrong2
+
+                            "Answer 2":
+                                hide screen countdown
+                                c "You chose 'Choice 2'"
+                                jump saturday_right2
+
+                            "Answer 3":
+                                hide screen countdown
+                                c "You chose 'Choice 3'"
+                                jump saturday_wrong2
+                    
+                    label saturday_slow_2:
+                        c "Time's up."
+                        jump study_saturday3
                         
-                        label saturday_slow_2:
-                            c "Time's up."
-                            jump study_saturday3
-                            
-                        label saturday_right2:
-                            c "Yeah, that's right!"
-                            #add dialogue
-                            jump study_saturday3
+                    label saturday_right2:
+                        c "Yeah, that's right!"
+                        #add dialogue
+                        jump study_saturday3
 
-                        label saturday_wrong2:
-                            c "Ah, that's wrong."
-                            #add dialogue
-                            jump study_saturday3
+                    label saturday_wrong2:
+                        c "Ah, that's wrong."
+                        #add dialogue
+                        jump study_saturday3
 
-                        # # # # # #
+                    # # # # # #
 
-                        label study_saturday3:
-                            $ time = 5
-                            $ timer_range = 5.5
-                            $ timer_jump = 'saturday_slow_3'
-                            show screen countdown
-                            menu:
-                                "Answer 1":
-                                    hide screen countdown
-                                    c "You chose 'Choice 1'"
-                                    jump saturday_wrong3
+                    label study_saturday3:
+                        $ time = 5
+                        $ timer_range = 5.5
+                        $ timer_jump = 'saturday_slow_3'
+                        show screen countdown
+                        menu:
+                            "Answer 1":
+                                hide screen countdown
+                                c "You chose 'Choice 1'"
+                                jump saturday_wrong3
 
-                                "Answer 2":
-                                    hide screen countdown
-                                    c "You chose 'Choice 2'"
-                                    jump saturday_right3
+                            "Answer 2":
+                                hide screen countdown
+                                c "You chose 'Choice 2'"
+                                jump saturday_right3
 
-                                "Answer 3":
-                                    hide screen countdown
-                                    c "You chose 'Choice 3'"
-                                    jump saturday_wrong3
-                        
-                        label saturday_slow_3:
-                            c "Took too long."
-                            jump saturday_done
+                            "Answer 3":
+                                hide screen countdown
+                                c "You chose 'Choice 3'"
+                                jump saturday_wrong3
+                    
+                    label saturday_slow_3:
+                        c "Took too long."
+                        jump saturday_done
 
-                        label saturday_right3:
-                            c "Oh nice, you got that one."
-                            #add dialogue
-                            jump saturday_done
+                    label saturday_right3:
+                        c "Oh nice, you got that one."
+                        #add dialogue
+                        jump saturday_done
 
-                        label saturday_wrong3:
-                            c "Oof, wrong."
-                            #add dialogue
-                            jump saturday_done
+                    label saturday_wrong3:
+                        c "Oof, wrong."
+                        #add dialogue
+                        jump saturday_done
 
     elif saturday_chill == True:
-            label saturday_chill:
+        label saturday_chill:
 
-                "saturday chill"
-                c "oh wow ur chilling w me today yay."
+            "saturday chill"
+            c "oh wow ur chilling w me today yay."
 
-                menu:
-                    "+ favor point":
-                        $ points_favor += 1
+            menu:
+                "+ favor point":
+                    $ points_favor += 1
 
-                    "no favor point":
-                        c "lol"
+                "no favor point":
+                    c "lol"
 
-                    "no favor point":
-                        c "ok"
+                "no favor point":
+                    c "ok"
 
-                menu:
-                    "+ favor point":
-                        $ points_favor += 1
+            menu:
+                "+ favor point":
+                    $ points_favor += 1
 
-                    "no favor point":
-                        c "lol"
+                "no favor point":
+                    c "lol"
 
-                    "no favor point":
-                        c "ok"
+                "no favor point":
+                    c "ok"
 
-                menu:
-                    "+ favor point":
-                        $ points_favor += 1
+            menu:
+                "+ favor point":
+                    $ points_favor += 1
 
-                    "no favor point":
-                        c "lol"
+                "no favor point":
+                    c "lol"
 
-                    "no favor point":
-                        c "ok"
+                "no favor point":
+                    c "ok"
 
-                jump saturday_done
+            jump saturday_done
 
 label saturday_done:
     "saturday is done yay"

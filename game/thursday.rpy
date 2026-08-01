@@ -9,15 +9,15 @@ label thursday:
     # STUDY PORTION
 
     if thursday_study == True:
-            label thursday_study:
+        label thursday_study:
 
-                "thursday study"
-                $ time = 5
-                $ timer_range = 5.5
-                $ timer_jump = 'thursday_slow_1'
+            "thursday study"
+            $ time = 5
+            $ timer_range = 5.5
+            $ timer_jump = 'thursday_slow_1'
 
-                show screen countdown
-                menu:
+            show screen countdown
+            menu:
                     "Answer 1":
                         hide screen countdown
                         c "You chose 'Choice 1'"
@@ -126,42 +126,42 @@ label thursday:
     # CHILL PORTION
 
     elif thursday_chill == True:
-            label thursday_chill:
+        label thursday_chill:
 
-                "thursday chill"
-                c "oh wow ur chilling w me today yay."
+            "thursday chill"
+            c "oh wow ur chilling w me today yay."
 
-                menu:
-                    "+ favor point":
-                        $ points_favor += 1
+            menu:
+                "+ favor point":
+                    $ points_favor += 1
 
-                    "no favor point":
-                        c "lol"
+                "no favor point":
+                    c "lol"
 
-                    "no favor point":
-                        c "ok"
+                "no favor point":
+                    c "ok"
 
-                menu:
-                    "+ favor point":
-                        $ points_favor += 1
+            menu:
+                "+ favor point":
+                    $ points_favor += 1
 
-                    "no favor point":
-                        c "lol"
+                "no favor point":
+                    c "lol"
 
-                    "no favor point":
-                        c "ok"
+                "no favor point":
+                    c "ok"
 
-                menu:
-                    "+ favor point":
-                        $ points_favor += 1
+            menu:
+                "+ favor point":
+                    $ points_favor += 1
 
-                    "no favor point":
-                        c "lol"
+                "no favor point":
+                    c "lol"
 
-                    "no favor point":
-                        c "ok"
+                "no favor point":
+                    c "ok"
 
-                jump thursday_done
+            jump thursday_done
 
 label thursday_done:
     "thursday is done yay"
