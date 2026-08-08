@@ -127,6 +127,10 @@ label monday:
     elif monday_chill == True:
         label monday_chill:
 
+            scene bg bedroom
+            show claro home
+            with dissolve
+
             "monday chill"
 
             c "oh wow ur chilling w me today yay."

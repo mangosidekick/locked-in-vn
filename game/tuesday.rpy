@@ -1,15 +1,14 @@
 label tuesday:
 
-    scene bg classroom
-    
-    show claro
-
-    "it's tuesday"
 
     # STUDY PORTION
 
     if tuesday_study == True:
         label tuesday_study:
+
+            scene bg studyroom
+            show claro
+            with dissolve
 
             "tuesday study"
 
@@ -128,6 +127,10 @@ label tuesday:
 
     elif tuesday_chill == True:
         label tuesday_chill:
+
+            scene bg mall
+            show claro
+            with dissolve
 
             "tuesday chill"
 

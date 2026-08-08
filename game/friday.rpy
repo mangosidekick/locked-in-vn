@@ -1,15 +1,14 @@
 label friday:
 
-    scene bg classroom
-    
-    show claro
-
-    "it's friday"
     
     # STUDY PORTION
 
     if friday_study == True:
         label friday_study:
+
+            scene bg studyroom
+            show claro
+            with dissolve
 
             "friday study"
             $ time = 5
@@ -127,6 +126,10 @@ label friday:
 
     elif friday_chill == True:
         label friday_chill:
+
+            scene bg bedroom
+            show claro home
+            with dissolve
 
             "friday chill"
             c "oh wow ur chilling w me today yay."

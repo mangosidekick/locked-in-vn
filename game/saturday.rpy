@@ -1,15 +1,15 @@
 label saturday:
 
-    scene bg classroom
-    
-    show claro
-
-    "it's saturday"
 
     if saturday_study == True:
         label saturday_study:
 
+            scene bg studyroom
+            show claro
+            with dissolve
+
             "saturday study"
+
             $ time = 5
             $ timer_range = 5.5
             $ timer_jump = 'saturday_slow_1'
@@ -123,6 +123,10 @@ label saturday:
 
     elif saturday_chill == True:
         label saturday_chill:
+
+            scene bg mall
+            show claro
+            with dissolve
 
             "saturday chill"
             c "oh wow ur chilling w me today yay."

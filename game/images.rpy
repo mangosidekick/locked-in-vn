@@ -1,6 +1,6 @@
 layeredimage claro:
 
-    zoom 0.47
+    zoom 0.48
 
     #base
     always "claro_base"

@@ -1,8 +1,6 @@
 label sunday:
 
-    scene bg room
-
-    show claro
+    scene bg studyroom
 
     c "This is sunday"
 

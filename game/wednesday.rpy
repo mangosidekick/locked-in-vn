@@ -1,8 +1,8 @@
 label wednesday:
 
-    scene bg classroom
+    scene bg park
     
-    show claro
+    show claro fancy_dry hnormal
 
     "it's wednesday"
 
