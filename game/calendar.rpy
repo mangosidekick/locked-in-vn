@@ -314,8 +314,8 @@ label proceed:
     
     hide screen choiceButtons 
     hide screen calendarView
-    with dissolve
     jump monday
+    with dissolve
 
 
 
