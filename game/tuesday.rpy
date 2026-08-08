@@ -1,6 +1,5 @@
 label tuesday:
 
-
     # STUDY PORTION
 
     if tuesday_study == True:
@@ -129,7 +128,7 @@ label tuesday:
         label tuesday_chill:
 
             scene bg mall
-            show claro
+            show claro 
             with dissolve
 
             "tuesday chill"

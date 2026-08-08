@@ -304,9 +304,11 @@ label calendar:
 
     scene calendar_bg
 
-    show screen calendarView with dissolve
+    call screen calendarView with dissolve
 
-    $ renpy.pause(hard=True)
+    #$ renpy.pause(hard=True)
+
+
 
 label proceed:
     
