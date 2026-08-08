@@ -1,11 +1,5 @@
 label monday:
-
-    hide screen choiceButtons 
-    hide screen calendarView
-    with dissolve
     
-    "it's monday"
-
     # STUDY PORTION
 
     if monday_study == True:

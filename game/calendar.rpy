@@ -309,6 +309,10 @@ label calendar:
     $ renpy.pause(hard=True)
 
 label proceed:
+    
+    hide screen choiceButtons 
+    hide screen calendarView
+    with dissolve
     jump monday
 
 

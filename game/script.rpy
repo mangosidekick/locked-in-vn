@@ -13,6 +13,8 @@ label start:
 
     scene bg classroom
 
+    play music "audio/main.mp3" volume 0.5
+
     "Ah... college. You've been studying in this institution as an art student for a year now."
     "Here, you have introduced yourself countless times throughout your varied classes."
 
