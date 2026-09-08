@@ -13,7 +13,7 @@ label start:
 
     scene bg classroom
 
-    play music "audio/main.mp3" volume 0.5
+    play music "audio/main.wav" volume 0.5
 
     "Ah... college. You've been studying in this institution as an art student for a year now."
     "Here, you have introduced yourself countless times throughout your varied classes."
@@ -25,22 +25,6 @@ label start:
     $ surname = renpy.input("My surname is...", default = "Flores", length = 32)
     $ surname = surname.strip()
     $ surname = surname.capitalize()
-
-    p "{i}I go by...{/i}"
-
-    menu:
-        "she/her":
-            $prosub = "she"
-            $procon = "she's"
-            $proobj = "her"
-        "he/him":
-            $prosub = "he"
-            $procon = "he's"
-            $proobj = "his"
-        "they/them":
-            $prosub = "they"
-            $procon = "they're"
-            $proobj = "their"
 
     "You and your fellow students have been prepared by your professors for this dreaded week many times before."
     menu:

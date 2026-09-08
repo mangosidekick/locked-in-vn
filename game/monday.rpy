@@ -5,6 +5,8 @@ label monday:
     if monday_study == True:
         label monday_study:
 
+            play music "audio/study.wav" volume 0.5
+
             scene bg studyroom
             show claro
             with dissolve
