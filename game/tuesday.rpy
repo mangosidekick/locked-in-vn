@@ -141,7 +141,6 @@ label tuesday:
 
     elif tuesday_chill == True:
         label tuesday_chill:
-            
             play music "audio/main.wav" volume 0.5
 
             scene bg mall

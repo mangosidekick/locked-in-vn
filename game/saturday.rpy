@@ -5,7 +5,7 @@ label saturday:
         label saturday_study:
 
             play music "audio/study.wav" volume 0.5
-            
+
             scene bg studyroom
             show claro
             with dissolve
@@ -111,17 +111,30 @@ label saturday:
                     
                     label saturday_slow_3:
                         c "Took too long."
-                        jump saturday_done
+                        jump first_study_check_sat
 
                     label saturday_right3:
                         c "Oh nice, you got that one."
                         #add dialogue
-                        jump saturday_done
+                        jump first_study_check_sat
 
                     label saturday_wrong3:
                         c "Oof, wrong."
                         #add dialogue
-                        jump saturday_done
+                        jump first_study_check_sat
+
+            label first_study_check_sat:
+                if not first_study:
+                    c "first time studying"
+                    scene cg_firststudy with dissolve
+                    c "test test test"
+                    scene bg studyroom with dissolve
+                    show claro
+                    c "cg hidden"
+                    $ first_study = True
+                    jump saturday_done
+                else:
+                    jump saturday_done
 
     elif saturday_chill == True:
         label saturday_chill:

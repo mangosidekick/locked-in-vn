@@ -8,6 +8,7 @@ define p = Character("[playername]")
 
 default points_favor = 0
 default points_study = 0
+# this one v determines if its the first time you study :) it's for the cg to appear
 default first_study = False
 
 label start:
