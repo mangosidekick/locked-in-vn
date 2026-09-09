@@ -1,5 +1,7 @@
 label sunday:
 
+    play music "audio/main.wav" volume 0.5
+    
     scene bg studyroom
 
     c "This is sunday"

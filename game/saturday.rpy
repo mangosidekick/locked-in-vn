@@ -4,6 +4,8 @@ label saturday:
     if saturday_study == True:
         label saturday_study:
 
+            play music "audio/study.wav" volume 0.5
+            
             scene bg studyroom
             show claro
             with dissolve
@@ -123,6 +125,8 @@ label saturday:
 
     elif saturday_chill == True:
         label saturday_chill:
+
+            play music "audio/main.wav" volume 0.5
 
             scene bg mall
             show claro

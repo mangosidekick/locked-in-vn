@@ -8,6 +8,7 @@ define p = Character("[playername]")
 
 default points_favor = 0
 default points_study = 0
+default first_study = False
 
 label start:
 

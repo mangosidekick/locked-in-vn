@@ -296,6 +296,9 @@ label calendar:
 
     scene calendar_bg with dissolve
 
+    play music "audio/study.wav" volume 0.5
+
+
     p "Alright, time to decide."
     c "Let's be sure to take days off though, okay?"
     c "We can like, chill out and stuff..."
