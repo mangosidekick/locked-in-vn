@@ -53,3 +53,14 @@ layeredimage claro:
     group hair:
         attribute hnormal default
         attribute wet
+
+#wednesday rain definition
+
+image rain1 = Fixed(SnowBlossom("gui/rain1.png", 100, xspeed=(-600, -1000), yspeed=(1500, 2000), start=100))
+image rain2 = Fixed(SnowBlossom("gui/rain2.png", 100, xspeed=(-600, -1000), yspeed=(1500, 2000), start=100))
+image rainback:
+    "gui/rain1.png"
+    pause 0.1
+    "gui/rain2.png"
+    pause 0.1
+    repeat

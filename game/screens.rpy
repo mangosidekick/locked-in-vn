@@ -346,7 +346,6 @@ screen navigation():
             yalign 0.35
 
 
-
 style navigation_button is gui_button
 style navigation_button_text is gui_button_text
 
