@@ -5,7 +5,7 @@ label thursday:
 
     if thursday_study == True:
         label thursday_study:
-
+            stop sound
             play music "audio/study.wav" volume 0.5
 
             scene bg studyroom
@@ -140,7 +140,7 @@ label thursday:
 
     elif thursday_chill == True:
         label thursday_chill:
-
+            stop sound
             play music "audio/main.wav" volume 0.5
 
             scene bg bedroom
