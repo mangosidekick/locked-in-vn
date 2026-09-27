@@ -2,7 +2,7 @@ label dateday:
 
     scene bg room
 
-    play music "audio/date.wav" volume 0.5
+    play music "audio/bgm_date.wav" volume 0.5
 
     show claro
 

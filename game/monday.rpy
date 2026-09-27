@@ -5,7 +5,7 @@ label monday:
     if monday_study == True:
         label monday_study:
 
-            play music "audio/study.wav" volume 0.5
+            play music "audio/bgm_study.wav" volume 0.5
 
             scene bg studyroom
             show claro
@@ -143,7 +143,7 @@ label monday:
     elif monday_chill == True:
         label monday_chill:
 
-            play music "audio/main.wav" volume 0.5
+            play music "audio/bgm_main.wav" volume 0.5
 
             scene bg bedroom
             show claro home

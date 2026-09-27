@@ -141,7 +141,7 @@ label friday:
     elif friday_chill == True:
         label friday_chill:
 
-            play music "audio/main.wav" volume 0.5
+            play music "audio/bgm_main.wav" volume 0.5
 
             scene bg bedroom
             show claro home

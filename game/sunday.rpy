@@ -1,6 +1,6 @@
 label sunday:
 
-    play music "audio/main.wav" volume 0.5
+    play music "audio/bgm_main.wav" volume 0.5
 
     scene bg classroom
 
