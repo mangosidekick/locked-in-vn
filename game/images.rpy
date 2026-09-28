@@ -66,9 +66,9 @@ image rain:
 
 image rainback:
         "rain3.png"
-        0.2
+        0.3
         "rain1.png"
-        0.2
+        0.3
         "rain2.png"
-        0.2
+        0.3
         repeat

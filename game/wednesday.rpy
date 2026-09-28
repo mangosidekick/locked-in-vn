@@ -13,7 +13,7 @@ label wednesday:
     stop music
     show rainback:
         alpha 0.5
-    play sound "audio/sound_rain.mp3" volume 0.4 loop
+    play sound "audio/sound_rain.mp3" volume 0.3 loop
     show claro fancy_wet wet
     show rain
 
