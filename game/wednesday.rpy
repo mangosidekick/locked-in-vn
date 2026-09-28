@@ -11,8 +11,11 @@ label wednesday:
 
     scene bg park_rain
     stop music
-    play sound "audio/sound_rain.mp3" volume 0.4 fadein 5.0 loop
+    show rainback:
+        alpha 0.5
+    play sound "audio/sound_rain.mp3" volume 0.4 loop
     show claro fancy_wet wet
+    show rain
 
     c "im wet"
     jump thursday
