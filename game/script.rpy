@@ -10,7 +10,8 @@ default points_favor = 0
 default points_study = 0
 # this one v determines if its the first time you study :) it's for the cg to appear
 default first_study = False
-
+#this one is for hanging out for the first time yay
+default first_hang = False
 
 label start:
 
