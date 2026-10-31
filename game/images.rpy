@@ -72,3 +72,12 @@ image rainback:
         "rain2.png"
         0.3
         repeat
+
+image friday1:
+    "fri1.webp"
+
+image friday2:
+    "fri2.webp"
+
+image friday3:
+    "fri3.webp"
