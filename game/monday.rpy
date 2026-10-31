@@ -211,36 +211,11 @@ label monday:
                 if not first_hang:
 
                     scene cg_firsthang with dissolve
-                    c "Yawn…"
-                    c "I'm already beat."
-                    c "How about you?"
-
-                    menu:
-                        "I'm beat, too…":
-                            c "Yay…"
-                            c "Let's… sleeeep…"
-                            p "...We're gonna get kicked out."
-                            c "Mmmidon'tcare…"
-                            p "Dude."
-
-                        "I can still keep going.":
-                            p "We still have some time."
-                            c "Wow… I'm so jelly…"
-                            c "I'm gonna sleep… okay?"
-                            p "Okay, but don't blame me when the staff kicks you out."
-
-                    scene bg studyroom with dissolve
-                    show claro eclosed_1 bmad mpout
-                    c "Pfft- Okay, okay! I'm up!"
-                    show claro bhappy esmile msmile_open
-                    c "...I think we did a pretty good job today."
-                    show claro msmile_small
-                    p "Yeah! A whole day of studying… we're so strong, Claro."
-                    show claro eclosed_2 msmile_open
-                    c "You're so right, [playername]."
+                    c "first hang true"
                     $ first_hang = True
 
                     jump monday_done
+
                 else:
                     jump monday_done
 

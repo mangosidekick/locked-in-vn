@@ -205,7 +205,17 @@ label friday:
                 "no favor point":
                     c "ok"
 
-            jump friday_done
+            label first_hang_check_fri:
+                if not first_hang:
+
+                    scene cg_firsthang with dissolve
+                    c "first hang true"
+                    $ first_hang = True
+
+                    jump friday_done
+
+                else:
+                    jump friday_done
 
 label friday_done:
     "friday is done yay"
