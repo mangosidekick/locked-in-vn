@@ -74,10 +74,24 @@ image rainback:
         repeat
 
 image friday1:
-    "fri1.webp"
+    "studyq/fri1.png"
+    xalign 30
+    pause 0.4 rotate 10
+    pause 0.4 rotate 0
+    repeat
 
 image friday2:
-    "fri2.webp"
+    "studyq/fri2.png"
+    xalign 489
+    yalign 146
+    pause 0.4 rotate 20
+    pause 0.4 rotate 0
+    repeat
 
 image friday3:
-    "fri3.webp"
+    "studyq/fri3.png"
+    xalign 1178
+    yalign 387
+    pause 0.6 rotate 10
+    pause 0.6 rotate 0
+    repeat

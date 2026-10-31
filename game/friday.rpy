@@ -14,6 +14,33 @@ label friday:
             with dissolve
 
             "friday study"
+
+            
+            hide claro
+            show bg studyroom:
+                blur 15
+            with dissolve
+
+            "segdjsdgfjdsh"
+
+            show friday1
+            "1"
+            show friday2
+            "2"
+            show friday3
+            "3"
+
+
+            "quiz time happens after this"
+            show bg studyroom:
+                blur 0
+
+            hide friday1
+            hide friday2
+            hide friday3
+            with dissolve
+
+            # QUIZ TIME
             $ time = 5
             $ timer_range = 5.5
             $ timer_jump = 'friday_slow_1'
