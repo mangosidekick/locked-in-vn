@@ -75,23 +75,21 @@ image rainback:
 
 image friday1:
     "studyq/fri1.png"
-    xalign 30
+    xalign 0.05
+    yalign 0.7
     pause 0.4 rotate 10
     pause 0.4 rotate 0
     repeat
 
 image friday2:
     "studyq/fri2.png"
-    xalign 489
-    yalign 146
-    pause 0.4 rotate 20
-    pause 0.4 rotate 0
-    repeat
+    xalign 0.45
+    yalign 0.1
 
 image friday3:
     "studyq/fri3.png"
-    xalign 1178
-    yalign 387
-    pause 0.6 rotate 10
-    pause 0.6 rotate 0
-    repeat
+    xalign 1.0
+    yalign 0.4
+    #pause 0.6 rotate 10
+    #pause 0.6 rotate 0
+    #repeat
