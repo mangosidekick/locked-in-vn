@@ -134,27 +134,27 @@ label thursday:
 
                     menu:
                         "I'm beat, too…":
-                            c "Yay…"
-                            c "Let's… sleeeep…"
+                            c "We should rest…"
+                            c "Let's sleep together…"
                             p "...We're gonna get kicked out."
-                            c "Mmmidon'tcare…"
+                            c "Not if we're little snuggle bugs…"
                             p "Dude."
 
                         "I can still keep going.":
                             p "We still have some time."
-                            c "Wow… I'm so jelly…"
-                            c "I'm gonna sleep… okay?"
-                            p "Okay, but don't blame me when the staff kicks you out."
+                            c "Wow, you are so strong…"
+                            c "You can be strong for me…"
+                            p "I'm kicking you out."
 
                     scene bg studyroom with dissolve
                     show claro eclosed_1 bmad mpout
                     c "Pfft- Okay, okay! I'm up!"
                     show claro bhappy esmile msmile_open
-                    c "...I think we did a pretty good job today."
+                    c "...I think we did pretty well today."
                     show claro msmile_small
-                    p "Yeah! A whole day of studying… we're so strong, Claro."
+                    p "Let's do our best to catch up, okay?"
                     show claro eclosed_2 msmile_open
-                    c "You're so right, [playername]."
+                    c "Yep! We got this, [playername]."
                     $ first_study = True
                     jump thursday_done
                 else:

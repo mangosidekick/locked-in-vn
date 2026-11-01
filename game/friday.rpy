@@ -18,7 +18,7 @@ label friday:
             
             hide claro
             show bg studyroom:
-                blur 15
+                blur 30
             with dissolve
 
             "segdjsdgfjdsh"
