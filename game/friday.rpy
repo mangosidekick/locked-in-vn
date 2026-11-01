@@ -162,27 +162,28 @@ label friday:
 
                     menu:
                         "I'm beat, too…":
-                            c "Yay…"
-                            c "Let's… sleeeep…"
-                            p "...We're gonna get kicked out."
-                            c "Mmmidon'tcare…"
-                            p "Dude."
+                            c "Oh no…"
+                            c "Do you wanna take a nap?"
+                            p "I don't think that's a great idea..."
+                            c "No…"
+                            p "Yeah."
+
 
                         "I can still keep going.":
-                            p "We still have some time."
-                            c "Wow… I'm so jelly…"
-                            c "I'm gonna sleep… okay?"
-                            p "Okay, but don't blame me when the staff kicks you out."
+                            p "We really should keep going."
+                            c "...No."
+                            p "Bruh."
+
 
                     scene bg studyroom with dissolve
                     show claro eclosed_1 bmad mpout
                     c "Pfft- Okay, okay! I'm up!"
                     show claro bhappy esmile msmile_open
-                    c "...I think we did a pretty good job today."
+                    c "I studied just enough I think. What about you?"
                     show claro msmile_small
-                    p "Yeah! A whole day of studying… we're so strong, Claro."
+                    p "Yeah I think I've covered enough, too."
                     show claro eclosed_2 msmile_open
-                    c "You're so right, [playername]."
+                    c "Let's ace this, [playername]."
                     $ first_study = True
 
                     jump friday_done
