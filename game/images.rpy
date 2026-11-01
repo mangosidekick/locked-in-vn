@@ -75,16 +75,23 @@ image rainback:
 
 image friday1:
     "studyq/fri1.png"
+    #transform_anchor True
+    #anchor (0.5, 0.5)
     xalign 0.05
-    yalign 0.7
-    pause 0.4 rotate 10
-    pause 0.4 rotate 0
-    repeat
+    yalign 0.65
+    #pause 0.4 rotate 5
+    #pause 0.4 rotate -5
+    #repeat
 
 image friday2:
     "studyq/fri2.png"
+    #transform_anchor True
+    #anchor (0.5, 0.5)
     xalign 0.45
     yalign 0.1
+    #pause 0.9 rotate -10
+    #pause 0.9 rotate 10
+    #repeat
 
 image friday3:
     "studyq/fri3.png"
