@@ -193,7 +193,7 @@ label start:
             p "Yeah. So why me specifically?"
         
         "Ah, then… maybe we should work together?":
-            show claro enormal bhappy mnormal
+            show claro enormal mnormal bnormal
             p "I am. So stressed. And your help would be good."
             show claro esmile msmile_open bnormal
             c "Ah, I was just about to ask that! Since…"
@@ -203,7 +203,7 @@ label start:
             c "Oh."
             show claro bhuh esmile msmile_open -blushsmall
             c "Yeah! I was just about to ask that!"
-            show claro
+            show claro eclosed_2 bhappy
             c "Especially since…"
 
     
@@ -279,19 +279,19 @@ label start:
             c "That's what's up! We got this. Trust."
 
         "Just the two of us~":
-            show claro
+            show claro esmile bhappy blushsmall msmile_open
             c "Pfft- We can make it if we try!"
-            show claro
+            show claro msmile_small -blushsmall
             p "We'll ace this together."
-            show claro
+            show claro bmad eclosed_1 msmile_open
             c "That's right!"
 
         "We... we can do this!":
-            show claro
+            show claro bnormal msmile_open eclosed_1
             c "Yep, I've got your back!"
-            show claro
+            show claro msmile_small esmile
             p "Then I've got yours."
-            show claro
+            show claro msmile_big eclosed_2 bmad
             c "Let's do this."
             
     "The both of you agreed to meet up later to set up your schedule."
