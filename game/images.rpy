@@ -16,6 +16,7 @@ layeredimage claro:
     group fx:
         attribute blush
         attribute sweat
+        attribute blushsmall
     #face
     group brow:
         attribute bnormal default

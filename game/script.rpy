@@ -119,25 +119,25 @@ label start:
             p "I know, right? So, what's up with you?"
         
         "Mmm, just daydreaming about whatever.":
-            show claro
+            show claro bhuh mopen_wide
             c "Like, what?"
-            show claro
+            show claro mnormal
             p "Just… stuff."
-            show claro
+            show claro esquint mopen
             c "What about our finals?"
-            show claro
+            show claro enormal mnormal bnormal
             "You simply shrug. You were thinking about Claro, but you're not particularly worried over anything."
-            show claro
+            show claro bhappy
             p "So what's up with you?"
 
         "...I'm stressed out about finals, to be honest.":
-            show claro
+            show claro bsad mopen
             c "Oh, [playername]..."
-            show claro
+            show claro elid_away bsad mopen_wide
             c "Yeah, I get that. I'm feeling pretty antsy myself."
-            show claro
+            show claro enormal msmile_small
             "You nod, a little relieved Claro's feeling the same way as you."
-            show claro
+            show claro bnormal enormal
             p "Um, what's up with you?"
 
     show claro bnormal mopen eaway 
@@ -193,15 +193,15 @@ label start:
             p "Yeah. So why me specifically?"
         
         "Ah, then… maybe we should work together?":
-            show claro
+            show claro enormal bhappy mnormal
             p "I am. So stressed. And your help would be good."
-            show claro
+            show claro esmile msmile_open bnormal
             c "Ah, I was just about to ask that! Since…"
         
         "We should team up then, just the two of us.":
-            show claro
+            show claro blushsmall bnormal eaway mopen
             c "Oh."
-            show claro
+            show claro bhuh esmile msmile_open -blushsmall
             c "Yeah! I was just about to ask that!"
             show claro
             c "Especially since…"
@@ -289,7 +289,9 @@ label start:
         "We... we can do this!":
             show claro
             c "Yep, I've got your back!"
+            show claro
             p "Then I've got yours."
+            show claro
             c "Let's do this."
             
     "The both of you agreed to meet up later to set up your schedule."
