@@ -114,12 +114,31 @@ label start:
         
         "I kind of don't want to deal with finals...":
             show claro bmad elid_away mopen_wide
-
             c "Ugh, for real. I just want to get back to ACTUALLY drawing again."
-
             show claro enormal bnormal mnormal
-
             p "I know, right? So, what's up with you?"
+        
+        "Mmm, just daydreaming about whatever.":
+            show claro
+            c "Like, what?"
+            show claro
+            p "Just… stuff."
+            show claro
+            c "What about our finals?"
+            show claro
+            "You simply shrug. You were thinking about Claro, but you're not particularly worried over anything."
+            show claro
+            p "So what's up with you?"
+
+        "...I'm stressed out about finals, to be honest.":
+            show claro
+            c "Oh, [playername]..."
+            show claro
+            c "Yeah, I get that. I'm feeling pretty antsy myself."
+            show claro
+            "You nod, a little relieved Claro's feeling the same way as you."
+            show claro
+            p "Um, what's up with you?"
 
     show claro bnormal mopen eaway 
     c "Uh... so..."
@@ -172,13 +191,28 @@ label start:
 
             c "Shit, really?"
             p "Yeah. So why me specifically?"
+        
+        "Ah, then… maybe we should work together?":
+            show claro
+            p "I am. So stressed. And your help would be good."
+            show claro
+            c "Ah, I was just about to ask that! Since…"
+        
+        "We should team up then, just the two of us.":
+            show claro
+            c "Oh."
+            show claro
+            c "Yeah! I was just about to ask that!"
+            show claro
+            c "Especially since…"
+
     
     show claro bhappy enormal mopen -sweat
     c "Well, I feel like I absorb information better with you around!"
 
     show claro enormal msmile_small
 
-    p "Well, it doesn't hurt to have a study buddy."
+    p "It doesn't hurt to have a study buddy."
 
     show claro bnormal
 
@@ -224,38 +258,39 @@ label start:
 
         "Then let's do it! We'll ace this.":
             show claro bhappy eclosed_1 msmile_open
-
             c "YES. You've always got my back."
-
             show claro esmile
-
             c "Thank you."
-
             show claro bnormal msmile_small
-
             c "I definitely owe you something for this."
 
         "Fine, I suppose it'll easier to focus with you.":
             show claro bhappy esmile msmile_small
-
             c "Perfect, thank you so much."
-
             show claro msmile_open eclosed_1 bhuh
-
             c "I owe you one, you're a big help y'know."
 
         "Welp. We gotta do what we gotta do.":
             show claro esquint msmile_open bmad
-
             c "Exactly. We'll get through this together."
-
             show claro msmile_small
-
             p "And together we are stronger."
-
             show claro msmile_open eclosed_1 bhappy
-
             c "That's what's up! We got this. Trust."
+
+        "Just the two of us~":
+            show claro
+            c "Pfft- We can make it if we try!"
+            show claro
+            p "We'll ace this together."
+            show claro
+            c "That's right!"
+
+        "We... we can do this!":
+            show claro
+            c "Yep, I've got your back!"
+            p "Then I've got yours."
+            c "Let's do this."
             
     "The both of you agreed to meet up later to set up your schedule."
     "Your professor arrives, marking the end of your conversation. Next week is the perfect opportunity to get to know Claro a little more..."
