@@ -107,7 +107,7 @@ label start:
             c "Riiight. You're up to something. "
             p "Hmm, am I?"
 
-            show claro esmile bmad mpout
+            show claro esmile bmad mpout blushsmall
 
             c "You're always up to something."
             p "No comment, so what's up with you?"
@@ -140,7 +140,7 @@ label start:
             show claro bnormal enormal
             p "Um, what's up with you?"
 
-    show claro bnormal mopen eaway 
+    show claro bnormal mopen eaway -blushsmall
     c "Uh... so..."
     show claro bmad elid_away mopen:
         zoom 1.2
@@ -279,9 +279,9 @@ label start:
             c "That's what's up! We got this. Trust."
 
         "Just the two of us~":
-            show claro esmile bhappy blushsmall msmile_open
+            show claro msmile_open eclosed_1 bhuh
             c "Pfft- We can make it if we try!"
-            show claro msmile_small -blushsmall
+            show claro msmile_small esmile -blushsmall
             p "We'll ace this together."
             show claro bmad eclosed_1 msmile_open
             c "That's right!"
