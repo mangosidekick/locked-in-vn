@@ -493,9 +493,10 @@ screen game_menu(title, scroll=None, yinitial=0.0, spacing=0):
     vbox:
         style_prefix "navigation"
         xpos gui.navigation_xpos
-        yalign 0.5
+        yalign 0.45
 
-        spacing gui.navigation_spacing
+        #spacing gui.navigation_spacing
+        spacing 30
 
         if main_menu:
 
@@ -682,6 +683,7 @@ screen file_slots(title):
 
                 key_events True
                 xalign 0.5
+                yalign 0.14
                 action page_name_value.Toggle()
 
                 input:
