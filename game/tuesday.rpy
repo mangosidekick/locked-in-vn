@@ -19,17 +19,18 @@ label tuesday:
 
             show screen countdown
             menu:
-                "Answer 1":
+                "RGB":
                     hide screen countdown
                     c "You chose 'Choice 1'"
+                    $ points_study += 1
                     jump tuesday_right1
 
-                "Answer 2":
+                "CMYK":
                     hide screen countdown
                     c "You chose 'Choice 2'"
                     jump tuesday_wrong1
 
-                "Answer 3":
+                "HSL":
                     hide screen countdown
                     c "You chose 'Choice 3'"
                     jump tuesday_wrong1
@@ -58,17 +59,18 @@ label tuesday:
                         $ timer_jump = 'tuesday_slow_2'
                         show screen countdown
                         menu:
-                            "Answer 1":
+                            "Passion.":
                                 hide screen countdown
                                 c "You chose 'Choice 1'"
                                 jump tuesday_wrong2
 
-                            "Answer 2":
+                            "Life.":
                                 hide screen countdown
                                 c "You chose 'Choice 2'"
+                                $ points_study += 1
                                 jump tuesday_right2
 
-                            "Answer 3":
+                            "Peace.":
                                 hide screen countdown
                                 c "You chose 'Choice 3'"
                                 jump tuesday_wrong2
@@ -95,20 +97,21 @@ label tuesday:
                         $ timer_jump = 'tuesday_slow_3'
                         show screen countdown
                         menu:
-                            "Answer 1":
+                            "Colors that lie on points of a rectangle on the color wheel.":
                                 hide screen countdown
                                 c "You chose 'Choice 1'"
                                 jump tuesday_wrong3
 
-                            "Answer 2":
+                            "Colors that are next to each other on the color wheel.":
                                 hide screen countdown
                                 c "You chose 'Choice 2'"
-                                jump tuesday_right3
+                                jump tuesday_wrong3
 
-                            "Answer 3":
+                            "Colors that are across each other on the color wheel.":
                                 hide screen countdown
                                 c "You chose 'Choice 3'"
-                                jump tuesday_wrong3
+                                $ points_study += 1
+                                jump tuesday_right3
                     
                     label tuesday_slow_3:
                         c "Took too long."

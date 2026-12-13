@@ -64,7 +64,7 @@ label monday:
                                 c "You chose 'Choice 1'"
                                 jump monday_wrong2
 
-                            "Level 1, 2 and 3":
+                            "Level 1, 2 and 3.":
                                 hide screen countdown
                                 c "You chose 'Choice 2'"
                                 jump monday_wrong2
