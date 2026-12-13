@@ -19,17 +19,18 @@ label monday:
 
             show screen countdown
             menu:
-                "Answer 1":
+                "Things that appear on-camera.":
                     hide screen countdown
                     c "You chose 'Choice 1'"
+                    $ points_study += 1
                     jump monday_right1
 
-                "Answer 2":
+                "Organizing stuff for cooking.":
                     hide screen countdown
                     c "You chose 'Choice 2'"
                     jump monday_wrong1
 
-                "Answer 3":
+                "Putting things on a page.":
                     hide screen countdown
                     c "You chose 'Choice 3'"
                     jump monday_wrong1
@@ -58,20 +59,21 @@ label monday:
                         $ timer_jump = 'monday_slow_2'
                         show screen countdown
                         menu:
-                            "Answer 1":
+                            "Introduction - Body - Conclusion.":
                                 hide screen countdown
                                 c "You chose 'Choice 1'"
                                 jump monday_wrong2
 
-                            "Answer 2":
+                            "Level 1, 2 and 3":
                                 hide screen countdown
                                 c "You chose 'Choice 2'"
-                                jump monday_right2
+                                jump monday_wrong2
 
-                            "Answer 3":
+                            "Setup - Confrontation - Resolution.":
                                 hide screen countdown
                                 c "You chose 'Choice 3'"
-                                jump monday_wrong2
+                                $ points_study += 1
+                                jump monday_right2
                     
                     label monday_slow_2:
                         c "Time's up."
@@ -95,17 +97,18 @@ label monday:
                         $ timer_jump = 'monday_slow_3'
                         show screen countdown
                         menu:
-                            "Answer 1":
+                            "It's been here since the beginning of time.":
                                 hide screen countdown
                                 c "You chose 'Choice 1'"
                                 jump monday_wrong3
 
-                            "Answer 2":
+                            "It's the youngest and most recent.":
                                 hide screen countdown
                                 c "You chose 'Choice 2'"
+                                $ points_study += 1
                                 jump monday_right3
 
-                            "Answer 3":
+                            "It's pretty old.":
                                 hide screen countdown
                                 c "You chose 'Choice 3'"
                                 jump monday_wrong3
