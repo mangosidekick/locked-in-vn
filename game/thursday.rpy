@@ -19,20 +19,21 @@ label thursday:
 
             show screen countdown
             menu:
-                "Answer 1":
+                "Spice, Spirit, Silver.":
                     hide screen countdown
                     c "You chose 'Choice 1'"
-                    jump thursday_right1
+                    jump thursday_wrong1
 
-                "Answer 2":
+                "Blood, Bronze, Beauty.":
                     hide screen countdown
                     c "You chose 'Choice 2'"
                     jump thursday_wrong1
 
-                "Answer 3":
+                "God, Gold, Glory.":
                     hide screen countdown
                     c "You chose 'Choice 3'"
-                    jump thursday_wrong1
+                    $ points_study += 1
+                    jump thursday_right1
 
                     label thursday_slow_1:
                         c "No answer? Okay."
@@ -58,17 +59,19 @@ label thursday:
                         $ timer_jump = 'thursday_slow_2'
                         show screen countdown
                         menu:
-                            "Answer 1":
+                            "4th of July, 1946":
                                 hide screen countdown
                                 c "You chose 'Choice 1'"
-                                jump thursday_wrong2
-
-                            "Answer 2":
-                                hide screen countdown
-                                c "You chose 'Choice 2'"
+                                $ points_study += 2
                                 jump thursday_right2
 
-                            "Answer 3":
+                            "12th of June, 1898":
+                                hide screen countdown
+                                c "You chose 'Choice 2'"
+                                $ points_study += 1
+                                jump thursday_right2
+
+                            "5th of November, 1921":
                                 hide screen countdown
                                 c "You chose 'Choice 3'"
                                 jump thursday_wrong2
@@ -95,17 +98,18 @@ label thursday:
                         $ timer_jump = 'thursday_slow_3'
                         show screen countdown
                         menu:
-                            "Answer 1":
+                            "The Greater East Asian Co-Affluence Organization.":
                                 hide screen countdown
                                 c "You chose 'Choice 1'"
                                 jump thursday_wrong3
 
-                            "Answer 2":
+                            "The Greater East Asia Co-Prosperity Sphere.":
                                 hide screen countdown
                                 c "You chose 'Choice 2'"
+                                $ points_study += 1
                                 jump thursday_right3
 
-                            "Answer 3":
+                            "The Greater East Asia Co-Abundance Order.":
                                 hide screen countdown
                                 c "You chose 'Choice 3'"
                                 jump thursday_wrong3
