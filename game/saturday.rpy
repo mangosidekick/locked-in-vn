@@ -18,20 +18,21 @@ label saturday:
 
             show screen countdown
             menu:
-                "Answer 1":
+                "Blocking.":
                     hide screen countdown
                     c "You chose 'Choice 1'"
-                    jump saturday_right1
+                    jump saturday_wrong1
 
-                "Answer 2":
+                "Brainstorming.":
                     hide screen countdown
                     c "You chose 'Choice 2'"
                     jump saturday_wrong1
 
-                "Answer 3":
+                "Concept art.":
                     hide screen countdown
                     c "You chose 'Choice 3'"
-                    jump saturday_wrong1
+                    $ points_study += 1
+                    jump saturday_right1
 
                     label saturday_slow_1:
                         c "No answer? Okay."
@@ -57,17 +58,18 @@ label saturday:
                         $ timer_jump = 'saturday_slow_2'
                         show screen countdown
                         menu:
-                            "Answer 1":
+                            "Visual development.":
                                 hide screen countdown
                                 c "You chose 'Choice 1'"
                                 jump saturday_wrong2
 
-                            "Answer 2":
+                            "Worldbuilding.":
                                 hide screen countdown
                                 c "You chose 'Choice 2'"
+                                $ points_study += 1
                                 jump saturday_right2
 
-                            "Answer 3":
+                            "Narrative storytelling.":
                                 hide screen countdown
                                 c "You chose 'Choice 3'"
                                 jump saturday_wrong2
@@ -94,17 +96,18 @@ label saturday:
                         $ timer_jump = 'saturday_slow_3'
                         show screen countdown
                         menu:
-                            "Answer 1":
+                            "Softness":
                                 hide screen countdown
                                 c "You chose 'Choice 1'"
-                                jump saturday_wrong3
-
-                            "Answer 2":
-                                hide screen countdown
-                                c "You chose 'Choice 2'"
+                                $ points_study += 1
                                 jump saturday_right3
 
-                            "Answer 3":
+                            "Sharpness":
+                                hide screen countdown
+                                c "You chose 'Choice 2'"
+                                jump saturday_wrong3
+
+                            "Firmness":
                                 hide screen countdown
                                 c "You chose 'Choice 3'"
                                 jump saturday_wrong3
