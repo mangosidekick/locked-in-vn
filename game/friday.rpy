@@ -47,17 +47,18 @@ label friday:
 
             show screen countdown
             menu:
-                "Answer 1":
+                "Utility Algebra":
                     hide screen countdown
                     c "You chose 'Choice 1'"
-                    jump friday_right1
-
-                "Answer 2":
-                    hide screen countdown
-                    c "You chose 'Choice 2'"
                     jump friday_wrong1
 
-                "Answer 3":
+                "Utility Calculus":
+                    hide screen countdown
+                    c "You chose 'Choice 2'"
+                    $ points_study += 1
+                    jump friday_right1
+
+                "Utility Geometry":
                     hide screen countdown
                     c "You chose 'Choice 3'"
                     jump friday_wrong1
@@ -86,19 +87,15 @@ label friday:
                         $ timer_jump = 'friday_slow_2'
                         show screen countdown
                         menu:
-                            "Answer 1":
+                            "Yes.":
                                 hide screen countdown
                                 c "You chose 'Choice 1'"
-                                jump friday_wrong2
-
-                            "Answer 2":
-                                hide screen countdown
-                                c "You chose 'Choice 2'"
+                                $ points_study += 1
                                 jump friday_right2
 
-                            "Answer 3":
+                            "No.":
                                 hide screen countdown
-                                c "You chose 'Choice 3'"
+                                c "You chose 'Choice 2'"
                                 jump friday_wrong2
                     
                     label friday_slow_2:
@@ -123,17 +120,18 @@ label friday:
                         $ timer_jump = 'friday_slow_3'
                         show screen countdown
                         menu:
-                            "Answer 1":
+                            "Humanity law and Universal law.":
                                 hide screen countdown
                                 c "You chose 'Choice 1'"
-                                jump friday_wrong3
-
-                            "Answer 2":
-                                hide screen countdown
-                                c "You chose 'Choice 2'"
+                                $ points_study += 1
                                 jump friday_right3
 
-                            "Answer 3":
+                            "Murphy's law and Falkland's law.":
+                                hide screen countdown
+                                c "You chose 'Choice 2'"
+                                jump friday_wrong3
+
+                            "Constitutional law and administrative law.":
                                 hide screen countdown
                                 c "You chose 'Choice 3'"
                                 jump friday_wrong3
