@@ -17,5 +17,7 @@ label wednesday:
     show claro fancy_wet wet
     show rain
 
+    scene cg_rain with dissolve
+
     c "im wet"
     jump thursday

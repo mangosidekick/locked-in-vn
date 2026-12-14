@@ -8,7 +8,21 @@ label dateday:
 
     c "This is dateday"
 
-    c "make platonic and romantic version"
+    if date_yes == True:
+        jump dateromantic
+    
+    else:
+        jump dateplatonic
 
+    label dateromantic:
+        c "romantic"
+        scene cg_dateromantic with dissolve
+        c "yay"
+        jump end_credits
 
-    jump end_credits
+    label dateplatonic:
+        c "platonic"
+        scene cg_dateplatonic with dissolve
+        c "yay"
+        jump end_credits
+

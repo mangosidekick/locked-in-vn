@@ -7,11 +7,11 @@ label endings:
     c "This is the end of the game"
 
     label ending_evaluation:
-        if points_study >= 18:
+        if points_study >= 15:
             jump exam_best
-        elif points_study >= 13 and points_study <= 17:
+        elif points_study >= 10 and points_study <= 14:
             jump exam_good
-        elif points_study >= 6 and points_study <= 12:
+        elif points_study >= 7 and points_study <= 13:
             jump exam_pass
         else:
             jump exam_fail
@@ -45,9 +45,14 @@ label endings:
         show claro
 
         menu:
+            "ask to hang out":
+                    c "this is where u like hang out and stuff"
+                    jump dateday
+
             "ask on date":
                 if points_favor >= 4:
                     c "wow dateday"
+                    $ date_yes = True
                     jump dateday
 
                 else:

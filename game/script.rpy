@@ -12,6 +12,8 @@ default points_study = 0
 default first_study = False
 #this one is for hanging out for the first time yay
 default first_hang = False
+#for date day
+default date_yes = False
 
 label start:
 
