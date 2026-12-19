@@ -1,5 +1,5 @@
 label tuesday:
-
+    
     # STUDY PORTION
 
     if tuesday_study == True:
@@ -19,18 +19,18 @@ label tuesday:
 
             show screen countdown
             menu:
-                "RGB":
+                "Things that appear on-camera.":
                     hide screen countdown
                     c "You chose 'Choice 1'"
                     $ points_study += 1
                     jump tuesday_right1
 
-                "CMYK":
+                "Organizing stuff for cooking.":
                     hide screen countdown
                     c "You chose 'Choice 2'"
                     jump tuesday_wrong1
 
-                "HSL":
+                "Putting things on a page.":
                     hide screen countdown
                     c "You chose 'Choice 3'"
                     jump tuesday_wrong1
@@ -59,21 +59,21 @@ label tuesday:
                         $ timer_jump = 'tuesday_slow_2'
                         show screen countdown
                         menu:
-                            "Passion.":
+                            "Introduction - Body - Conclusion.":
                                 hide screen countdown
                                 c "You chose 'Choice 1'"
                                 jump tuesday_wrong2
 
-                            "Life.":
+                            "Level 1, 2 and 3.":
                                 hide screen countdown
                                 c "You chose 'Choice 2'"
-                                $ points_study += 1
-                                jump tuesday_right2
+                                jump tuesday_wrong2
 
-                            "Peace.":
+                            "Setup - Confrontation - Resolution.":
                                 hide screen countdown
                                 c "You chose 'Choice 3'"
-                                jump tuesday_wrong2
+                                $ points_study += 1
+                                jump tuesday_right2
                     
                     label tuesday_slow_2:
                         c "Time's up."
@@ -97,38 +97,37 @@ label tuesday:
                         $ timer_jump = 'tuesday_slow_3'
                         show screen countdown
                         menu:
-                            "Colors that lie on points of a rectangle on the color wheel.":
+                            "It's been here since the beginning of time.":
                                 hide screen countdown
                                 c "You chose 'Choice 1'"
                                 jump tuesday_wrong3
 
-                            "Colors that are next to each other on the color wheel.":
+                            "It's the youngest and most recent.":
                                 hide screen countdown
                                 c "You chose 'Choice 2'"
-                                jump tuesday_wrong3
-
-                            "Colors that are across each other on the color wheel.":
-                                hide screen countdown
-                                c "You chose 'Choice 3'"
                                 $ points_study += 1
                                 jump tuesday_right3
+
+                            "It's pretty old.":
+                                hide screen countdown
+                                c "You chose 'Choice 3'"
+                                jump tuesday_wrong3
                     
                     label tuesday_slow_3:
                         c "Took too long."
-                        jump first_study_check_tue
+                        jump first_study_check_mon
 
                     label tuesday_right3:
                         c "Oh nice, you got that one."
                         #add dialogue
-                        jump first_study_check_tue
+                        jump first_study_check_mon
 
                     label tuesday_wrong3:
-                        c "Oof, wrong."
-                        #add dialogue
-                        jump first_study_check_tue
+                            c "Oof, wrong."
+                            #add dialogue
+                            jump first_study_check_mon
 
-            label first_study_check_tue:
-
+            label first_study_check_mon:
                 if not first_study:
 
                     scene cg_firststudy with dissolve
@@ -139,42 +138,42 @@ label tuesday:
                     menu:
                         "I'm beat, too…":
                             c "Yay…"
-                            c "Let's… relax again…"
-                            p "Focus, man! We'll get kicked out."
-                            c "Ionwanna…"
+                            c "Let's… sleeeep…"
+                            p "...We're gonna get kicked out."
+                            c "Mmmidon'tcare…"
                             p "Dude."
-
 
                         "I can still keep going.":
                             p "We still have some time."
-                            c "Oh… that's nice…"
+                            c "Wow… I'm so jelly…"
                             c "I'm gonna sleep… okay?"
-                            p "Huh, sure. I'm gonna leave you here then.."
-
+                            p "Okay, but don't blame me when the staff kicks you out."
 
                     scene bg studyroom with dissolve
                     show claro eclosed_1 bmad mpout
                     c "Pfft- Okay, okay! I'm up!"
                     show claro bhappy esmile msmile_open
-                    c "Managed to catch up on some subjects. You doing good?"
+                    c "...I think we did a pretty good job today."
                     show claro msmile_small
-                    p "Yeah! Glad we could recover some study time."
+                    p "Yeah! A whole day of studying… we're so strong, Claro."
                     show claro eclosed_2 msmile_open
-                    c "Thanks for today, [playername]."
+                    c "You're so right, [playername]."
                     $ first_study = True
 
                     jump tuesday_done
                 else:
                     jump tuesday_done
 
+    
     # CHILL PORTION
 
     elif tuesday_chill == True:
         label tuesday_chill:
+
             play music "audio/bgm_main.wav" volume 0.5
 
-            scene bg mall
-            show claro 
+            scene bg bedroom
+            show claro home
             with dissolve
 
             "tuesday chill"
@@ -211,7 +210,7 @@ label tuesday:
                 "no favor point":
                     c "ok"
 
-            label first_hang_check_tue:
+            label first_hang_check_mon:
                 if not first_hang:
 
                     scene cg_firsthang with dissolve
@@ -223,6 +222,8 @@ label tuesday:
                 else:
                     jump tuesday_done
 
-label tuesday_done:
-    "tuesday is done yay"
-    jump wednesday
+        
+
+    label tuesday_done:
+        "tuesday is done yay"
+        jump wednesday
